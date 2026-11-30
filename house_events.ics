@@ -27,273 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:910c0ae0d977c937@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261124T190000
-DTEND;TZID=America/Chicago:20261124T230000
-SUMMARY:John Summit
-LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL
-DESCRIPTION:Arena show (night 1). All ages. Info/tickets: https://19hz.info
- /eventlisting_CHI.php
-URL:https://19hz.info/eventlisting_CHI.php
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:e1ddcd88cde41cb7@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261125T190000
-DTEND;TZID=America/Chicago:20261126T020000
-SUMMARY:Thanksgiving Eve with a Massive House Music DJ Lineup
-LOCATION:Le Nocturne Chicago\, 4810 N Broadway\, Chicago\, IL 60640
-DESCRIPTION:21+. From $12.51. Info/tickets: https://www.eventbrite.com/e/th
- anksgiving-eve-with-a-massive-house-music-dj-lineup-tickets-2003265979471
-URL:https://www.eventbrite.com/e/thanksgiving-eve-with-a-massive-house-musi
- c-dj-lineup-tickets-2003265979471
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:75cd9c895481f32d@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261125T200000
-DTEND;TZID=America/Chicago:20261126T000000
-SUMMARY:John Summit
-LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL
-DESCRIPTION:Arena show (night 2). All ages. Info/tickets: https://19hz.info
- /eventlisting_CHI.php
-URL:https://19hz.info/eventlisting_CHI.php
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:16bfebefbda88174@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261125T210000
-DTEND;TZID=America/Chicago:20261126T020000
-SUMMARY:Neon Oasis: Reggaeton\, Latin House\, Latin Hits
-LOCATION:Utopian Tailgate\, 1608 N Wells St\, Chicago\, IL
-DESCRIPTION:21+. From $7.92. Info/tickets: https://www.eventbrite.com/e/neo
- n-oasis-reggaeton-latin-house-latin-hits-and-more-tickets-2004052246216
-URL:https://www.eventbrite.com/e/neon-oasis-reggaeton-latin-house-latin-hit
- s-and-more-tickets-2004052246216
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:4b0dd05a0d56d7e6@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261125T220000
-DTEND;TZID=America/Chicago:20261126T033000
-SUMMARY:Cedric Gervais
-LOCATION:Hideaway\, Chicago
-DESCRIPTION:From $11.85. Info/tickets: https://19hz.info/eventlisting_CHI.p
- hp
-URL:https://19hz.info/eventlisting_CHI.php
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:16448ad2540af7cf@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261125T220000
-DTEND;TZID=America/Chicago:20261126T040000
-SUMMARY:Things That Go Bump In The Night with Derrick Carter
-LOCATION:Smartbar\, 3730 N Clark St\, Chicago\, IL 60613
-DESCRIPTION:Thanksgiving Eve house night. $20-25. 21+. Info/tickets: https:
- //smartbarchicago.com/
-URL:https://smartbarchicago.com/
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:2455d50360de91e9@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261127T200000
-DTEND;TZID=America/Chicago:20261128T020000
-SUMMARY:Black Friday "The Journey" w/ Craig Loftis & Greg Gray
-LOCATION:6817 S South Chicago Ave\, Chicago\, IL
-DESCRIPTION:Chicago house music. From $13.58. Info/tickets: https://www.eve
- ntbrite.com/e/black-friday-the-journey-tickets-2004340530482
-URL:https://www.eventbrite.com/e/black-friday-the-journey-tickets-200434053
- 0482
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:6da19f256e6ba6dd@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261127T210000
-DTEND;TZID=America/Chicago:20261128T020000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20261226T055959Z
-SUMMARY:House Party at Meeting House Tavern (weekly Fridays)
-LOCATION:Meeting House Tavern\, 5025 N Clark St\, Chicago\, IL
-DESCRIPTION:Weekly Friday house night in Andersonville. Info/tickets: https
- ://gathryapp.com/chicago/meeting-house-tavern/s/house-party?date=26-12-11
-URL:https://gathryapp.com/chicago/meeting-house-tavern/s/house-party?date=2
- 6-12-11
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:cc4e52e17d14e9c4@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261127T210000
-DTEND;TZID=America/Chicago:20261128T020000
-SUMMARY:Tchami
-LOCATION:Ramova Theatre\, 3518 S Halsted St\, Chicago\, IL
-DESCRIPTION:18+. From $31.52. Info/tickets: https://19hz.info/eventlisting_
- CHI.php
-URL:https://19hz.info/eventlisting_CHI.php
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:267a8f3765fc0188@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261127T220000
-DTEND;TZID=America/Chicago:20261128T020000
-SUMMARY:Daniel Allan (360° Set)
-LOCATION:Concord Music Hall\, 2047 N Milwaukee Ave\, Chicago\, IL
-DESCRIPTION:18+. Info/tickets: https://19hz.info/eventlisting_CHI.php
-URL:https://19hz.info/eventlisting_CHI.php
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:36a1eb2fd13ef7ea@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261127T220000
-DTEND;TZID=America/Chicago:20261128T030000
-SUMMARY:Josh Baker
-LOCATION:Radius\, 640 W Cermak Rd\, Chicago\, IL 60616
-DESCRIPTION:Tech house. 18+. Info/tickets: https://19hz.info/eventlisting_C
- HI.php
-URL:https://19hz.info/eventlisting_CHI.php
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:34f9f7fefe0c0755@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261127T220000
-DTEND;TZID=America/Chicago:20261128T040000
-SUMMARY:Eelke Kleijn
-LOCATION:Sound-Bar\, 226 W Ontario St\, Chicago\, IL
-DESCRIPTION:21+. $19.45-29.82. Info/tickets: https://19hz.info/eventlisting
- _CHI.php
-URL:https://19hz.info/eventlisting_CHI.php
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:e0b7e347e64b022a@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261128T160000
-DTEND;TZID=America/Chicago:20261128T220000
-SUMMARY:A Chosen Few DJs House Music Day Party
-LOCATION:Le Nocturne Chicago\, 4810 N Broadway\, Chicago\, IL 60640
-DESCRIPTION:21+. From $12.51. Info/tickets: https://www.eventbrite.com/e/a-
- chosen-few-djs-house-music-day-party-tickets-2003473339691
-URL:https://www.eventbrite.com/e/a-chosen-few-djs-house-music-day-party-tic
- kets-2003473339691
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:9821975383615f7d@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261128T183000
-DTEND;TZID=America/Chicago:20261128T213000
-SUMMARY:Soulful Holiday Lights Trolley: Motown\, R&B & House
-LOCATION:230 W North Ave\, Chicago\, IL
-DESCRIPTION:Listed as sold out. Info/tickets: https://www.eventbrite.com/e/
- soulful-holiday-lights-trolley-celebrating-motown-r-b-house-tickets-199763
- 3916820
-URL:https://www.eventbrite.com/e/soulful-holiday-lights-trolley-celebrating
- -motown-r-b-house-tickets-1997633916820
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:50d8cc9ddd632e13@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261128T200000
-DTEND;TZID=America/Chicago:20261129T030000
-SUMMARY:Velvet Hours w/ Aaron Antoniou & Sean Parks
-LOCATION:Blue Leopard Lounge\, 1252 N Wells St\, Chicago\, IL
-DESCRIPTION:Info/tickets: https://www.eventbrite.com/e/velvet-hours-waaron-
- antoniou-sean-parks-tickets-2004329303903
-URL:https://www.eventbrite.com/e/velvet-hours-waaron-antoniou-sean-parks-ti
- ckets-2004329303903
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:4fde73c019f8e115@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T030000
-SUMMARY:Miester presents BACKROOM 001: D-Unity\, Miester & Bulat
-LOCATION:Bassline 2239\, 2239 S Michigan Ave\, Chicago\, IL
-DESCRIPTION:Underground house & techno. From $40.25. Info/tickets: https://
- www.eventbrite.com/e/miester-presents-backroom-001-d-unity-miester-bulat-t
- ickets-2004041082826
-URL:https://www.eventbrite.com/e/miester-presents-backroom-001-d-unity-mies
- ter-bulat-tickets-2004041082826
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:bfe5f2dd86823b32@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T050000
-SUMMARY:Mushroom Jazz ft. Mark Farina\, DJ Heather\, Michael Serafini
-LOCATION:Smartbar\, 3730 N Clark St\, Chicago\, IL 60613
-DESCRIPTION:Deep house / jazz. $20-25. 21+. Info/tickets: https://smartbarc
- hicago.com/
-URL:https://smartbarchicago.com/
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:5f1edad820a89af3@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T050000
-SUMMARY:Rafa Barrios
-LOCATION:Spybar\, 646 N Franklin St\, Chicago\, IL 60654
-DESCRIPTION:$20. Info/tickets: https://19hz.info/eventlisting_CHI.php
-URL:https://19hz.info/eventlisting_CHI.php
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:c958598f6b8269a9@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261128T230000
-DTEND;TZID=America/Chicago:20261129T050000
-SUMMARY:Joe Gauthreaux: Saturday Night Dance Party
-LOCATION:Hydrate Nightclub\, 3458 N Halsted St\, Chicago\, IL
-DESCRIPTION:High-energy house. $28.52. 21+. Info/tickets: https://www.event
- brite.com/e/joe-gauthreaux-saturday-night-dance-party-tickets-200387191784
- 9
-URL:https://www.eventbrite.com/e/joe-gauthreaux-saturday-night-dance-party-
- tickets-2003871917849
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:e10ef37e4f5edfaf@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261129T160000
-DTEND;TZID=America/Chicago:20261129T210000
-SUMMARY:Speakeasy House Radio x Gorilla Gay Bar: Sunday Therapy w/ DJ Holog
- raphic\, wOLFY!\, MARRIO
-LOCATION:Le Nocturne Chicago\, 4810 N Broadway\, Chicago\, IL 60640
-DESCRIPTION:21+. From $10. Info/tickets: https://www.eventbrite.com/e/speak
- easy-house-radio-dj-holographic-wolfy-marrio-tickets-2003821829032
-URL:https://www.eventbrite.com/e/speakeasy-house-radio-dj-holographic-wolfy
- -marrio-tickets-2003821829032
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
-UID:08fd1f268d46ee2f@chicago-house-calendar
-DTSTAMP:20261123T150944Z
-DTSTART;TZID=America/Chicago:20261129T220000
-DTEND;TZID=America/Chicago:20261130T030000
-SUMMARY:Queen! ft. Derrick Carter\, Michael Serafini\, Shaun J Wright
-LOCATION:Smartbar\, 3730 N Clark St\, Chicago\, IL 60613
-DESCRIPTION:Smartbar's Sunday house residency. $15-20. 21+. Info/tickets: h
- ttps://smartbarchicago.com/
-URL:https://smartbarchicago.com/
-CATEGORIES:House Music
-END:VEVENT
-BEGIN:VEVENT
 UID:89aba23e1f0d4030@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261204T180000
 DTEND;TZID=America/Chicago:20261205T003000
 SUMMARY:Footnotes\, curated by Terry Hunter (w/ Nosha Luv\, LeNix)
@@ -306,8 +41,34 @@ URL:https://www.eventbrite.com/e/footnotes-curated-by-grammy-nominated-terr
 CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
+UID:a6793179ce71de7f@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20261204T210000
+DTEND;TZID=America/Chicago:20261205T010000
+SUMMARY:Gramaphone Records presents Clark St Jams: Michael Serafini & Tony 
+ G
+LOCATION:Schubas\, 3159 N Southport Ave\, Chicago\, IL
+DESCRIPTION:Free. 21+. Info/tickets: https://19hz.info/eventlisting_CHI.php
+URL:https://19hz.info/eventlisting_CHI.php
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
+UID:039ce289666d5629@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20261204T210000
+DTEND;TZID=America/Chicago:20261205T020000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20261226T055959Z
+SUMMARY:House Party at Meeting House Tavern (weekly Fridays)
+LOCATION:Meeting House Tavern\, 5025 N Clark St\, Chicago\, IL
+DESCRIPTION:Weekly Friday house night in Andersonville. Info/tickets: https
+ ://gathryapp.com/chicago/meeting-house-tavern/s/house-party?date=26-12-11
+URL:https://gathryapp.com/chicago/meeting-house-tavern/s/house-party?date=2
+ 6-12-11
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
 UID:668a57ef044fb8f5@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261204T220000
 DTEND;TZID=America/Chicago:20261205T030000
 SUMMARY:Seth Troxler\, Hiroko Yamamura
@@ -318,7 +79,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:7c2b6405b1eb620f@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261205T190000
 DTEND;TZID=America/Chicago:20261205T230000
 SUMMARY:Shedd Aquarium Holiday House Party: Dee Jay Alicia & DJ Ron Troupe
@@ -331,7 +92,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:ece79a6e806d48ca@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261205T203000
 DTEND;TZID=America/Chicago:20261206T010000
 SUMMARY:First Saturdays w/ Tim Spinnin Schommer: House & Freestyle w/ DJ Co
@@ -346,7 +107,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:e0a2902b951bc0bd@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261205T210000
 DTEND;TZID=America/Chicago:20261206T020000
 SUMMARY:House Calls 'In The Round' w/ Enzo Siragusa
@@ -356,8 +117,20 @@ URL:https://19hz.info/eventlisting_CHI.php
 CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
+UID:5cd55b90a714c892@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20261205T220000
+DTEND;TZID=America/Chicago:20261206T030000
+SUMMARY:Eric Prydz
+LOCATION:Radius\, 640 W Cermak Rd\, Chicago\, IL 60616
+DESCRIPTION:Progressive house. 18+. Info/tickets: https://19hz.info/eventli
+ sting_CHI.php
+URL:https://19hz.info/eventlisting_CHI.php
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
 UID:0c058f163a8cdcea@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261205T220000
 DTEND;TZID=America/Chicago:20261206T040000
 SUMMARY:House Music Is Home: DJ Sneak\, Terry Hunter\, Gene Hunt\, Mark Ang
@@ -372,7 +145,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:5743d6f4f120a229@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261205T230000
 DTEND;TZID=America/Chicago:20261206T043000
 SUMMARY:Toy Tonics: Chicago Jam
@@ -383,7 +156,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:e7bc36c1a3b2b02e@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261206T220000
 DTEND;TZID=America/Chicago:20261207T030000
 SUMMARY:Queen! ft. D'Julz\, Janky\, Michael Serafini
@@ -395,7 +168,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:8f7813114b178fe8@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261211T180000
 DTEND;TZID=America/Chicago:20261212T003000
 SUMMARY:Footnotes with Kenny Dope & Terry Hunter
@@ -409,7 +182,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:5e5f8d09cf34427f@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261211T183000
 DTEND;TZID=America/Chicago:20261211T213000
 SUMMARY:Soulful Holiday Lights Trolley: Motown\, R&B & House
@@ -422,7 +195,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:5db675d7072bb24f@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261211T200000
 DTEND;TZID=America/Chicago:20261212T000000
 SUMMARY:Amtrac
@@ -433,7 +206,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:ca46615353be8a69@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261211T210000
 DTEND;TZID=America/Chicago:20261212T020000
 SUMMARY:House Calls w/ Arapu
@@ -444,7 +217,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:77501d808cbb6196@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261211T210000
 DTEND;TZID=America/Chicago:20261212T030000
 SUMMARY:elrow: Matt Sassari\, Nic Fanciulli\, Sonny Fodera\, Eats Everythin
@@ -456,7 +229,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:c43d2e5f8175e534@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261211T220000
 DTEND;TZID=America/Chicago:20261212T020000
 SUMMARY:'Twas The Night Before House: The Industry DJs Xmas Party
@@ -470,7 +243,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:e44d082d80b8e68e@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261211T220000
 DTEND;TZID=America/Chicago:20261212T020000
 SUMMARY:Janky's House
@@ -482,7 +255,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:b9a3c07df24673b9@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261211T220000
 DTEND;TZID=America/Chicago:20261212T040000
 SUMMARY:Derrick Carter
@@ -493,7 +266,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:9cd040d60780ff65@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261211T220000
 DTEND;TZID=America/Chicago:20261212T040000
 SUMMARY:Horse Meat Disco\, Shaun J Wright\, Sunshine Rewind
@@ -505,7 +278,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:4107b8a9f42bcd7a@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261212T160000
 DTEND;TZID=America/Chicago:20261212T220000
 SUMMARY:A House Music Is Love Day Party: Alan King\, Duane Powell\, Julius 
@@ -519,7 +292,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:b0d5728fdf9247b5@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261212T200000
 DTEND;TZID=America/Chicago:20261213T030000
 SUMMARY:Jamie 3:26 Double Nickel w/ Osunlade
@@ -531,7 +304,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:2170856373c1c437@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261212T210000
 DTEND;TZID=America/Chicago:20261213T030000
 SUMMARY:elrow: Armand Van Helden\, Bastian Bux\, Marco Faraone & more
@@ -544,7 +317,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:d42d9d37b35d0e4a@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261213T140000
 DTEND;TZID=America/Chicago:20261213T190000
 SUMMARY:The Funky Brunch Holiday Episode: Justin Martin
@@ -554,8 +327,22 @@ URL:https://19hz.info/eventlisting_CHI.php
 CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
+UID:4df0308573d2bf96@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20261213T150000
+DTEND;TZID=America/Chicago:20261213T190000
+SUMMARY:Sunday Service with DJ Duane Powell
+LOCATION:The Land School\, 7200 S Dorchester Ave\, Chicago\, IL
+DESCRIPTION:House & soul. Donation-based (suggested $10). Info/tickets: htt
+ ps://www.eventbrite.com/e/sunday-service-with-dj-duane-powell-tickets-2005
+ 305981171
+URL:https://www.eventbrite.com/e/sunday-service-with-dj-duane-powell-ticket
+ s-2005305981171
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
 UID:a412d5fe534b2c3b@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261213T220000
 DTEND;TZID=America/Chicago:20261214T030000
 SUMMARY:Queen! ft. Jonny Rock\, Michael Serafini\, Shaun J Wright
@@ -566,8 +353,22 @@ URL:https://smartbarchicago.com/
 CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
+UID:116e8f5827a66db0@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20261218T220000
+DTEND;TZID=America/Chicago:20261219T030000
+SUMMARY:OFFLIST presents THIS IS HOUSE
+LOCATION:ELA Nightclub\, Chicago
+DESCRIPTION:Rooted in Chicago house\, with hip-hop\, R&B & Afrobeats. Info/
+ tickets: https://www.eventbrite.com/e/offlist-presents-this-is-house-ticke
+ ts-2005419300111
+URL:https://www.eventbrite.com/e/offlist-presents-this-is-house-tickets-200
+ 5419300111
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
 UID:6072e000ff50ee49@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261218T220000
 DTEND;TZID=America/Chicago:20261219T040000
 SUMMARY:Hans Glader
@@ -578,7 +379,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:cb6cedb22486684d@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261218T220000
 DTEND;TZID=America/Chicago:20261219T050000
 SUMMARY:Theo Parrish (All Night Long)
@@ -590,7 +391,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:c2b14fc5faf4e3c9@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261219T160000
 DTEND;TZID=America/Chicago:20261219T210000
 SUMMARY:Colette\, DJ Heather\, Diz & Wyser
@@ -601,8 +402,19 @@ URL:https://19hz.info/eventlisting_CHI.php
 CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
+UID:244b2ddb394e95a5@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20261219T220000
+DTEND;TZID=America/Chicago:20261220T030000
+SUMMARY:Sonic Theory w/ DJ Heather & special guest
+LOCATION:Decibel\, 954 W Belmont Ave\, Chicago\, IL
+DESCRIPTION:21+. Info/tickets: https://19hz.info/eventlisting_CHI.php
+URL:https://19hz.info/eventlisting_CHI.php
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
 UID:08912bc0b3c71c53@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261219T220000
 DTEND;TZID=America/Chicago:20261220T050000
 SUMMARY:George Smeddles
@@ -613,7 +425,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:d9070b21aab64907@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261219T220000
 DTEND;TZID=America/Chicago:20261220T050000
 SUMMARY:t4tluvnrg ft. Eris Drew b2b Octo Octa\, Madeline
@@ -625,7 +437,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:6139c6b1ff89b6bf@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261220T220000
 DTEND;TZID=America/Chicago:20261221T040000
 SUMMARY:Queen! ft. Honey Dijon\, Derrick Carter\, Michael Serafini
@@ -637,7 +449,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:4b30920f6ad08708@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261226T220000
 DTEND;TZID=America/Chicago:20261227T040000
 SUMMARY:Green Velvet's La La Land: Carl Craig b2b Honeyluv\, Slugg\, DJ Hea
@@ -649,7 +461,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:eb4e51d2ddff09dd@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261226T220000
 DTEND;TZID=America/Chicago:20261227T040000
 SUMMARY:Transitions: 33 Below
@@ -660,7 +472,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:759e6993545fba41@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261227T220000
 DTEND;TZID=America/Chicago:20261228T030000
 SUMMARY:Queen! ft. Mr. White\, Michael Serafini\, Shaun J Wright
@@ -671,8 +483,19 @@ URL:https://smartbarchicago.com/
 CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
+UID:2d9c45ce9781a9b8@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20261227T220000
+DTEND;TZID=America/Chicago:20261228T040000
+SUMMARY:Stacey Pullen
+LOCATION:Spybar\, 646 N Franklin St\, Chicago\, IL 60654
+DESCRIPTION:$25. Info/tickets: https://19hz.info/eventlisting_CHI.php
+URL:https://19hz.info/eventlisting_CHI.php
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
 UID:727b3c930d3037c6@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261228T220000
 DTEND;TZID=America/Chicago:20261229T030000
 SUMMARY:Disco Dom: DJ Harvey\, Disco Deli
@@ -683,7 +506,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:6bc475fe444f3d09@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261228T220000
 DTEND;TZID=America/Chicago:20261229T030000
 SUMMARY:SG Lewis\, Derrick Carter\, Dazzle Camouflage
@@ -694,7 +517,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:0c4bf7845ca836dd@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261229T220000
 DTEND;TZID=America/Chicago:20261230T030000
 SUMMARY:Gorgon City
@@ -705,7 +528,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:1dcc0765045b6c08@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261229T220000
 DTEND;TZID=America/Chicago:20261230T030000
 SUMMARY:Maceo Plex + Ben UFO
@@ -716,7 +539,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:81aee40cb4db302d@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261230T220000
 DTEND;TZID=America/Chicago:20261231T040000
 SUMMARY:Eve of the Eve ft. Will Clarke
@@ -727,7 +550,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:9e1918c3591e8948@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261231T190000
 DTEND;TZID=America/Chicago:20270101T010000
 SUMMARY:Frankie Boots NYE Party: DJ Sheron's 50 Years of House
@@ -739,8 +562,19 @@ URL:https://chicagosocialbutterflies.com/wp-events/frankie-boots-new-years-
 CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
+UID:c13c4823f1da36b1@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20261231T210000
+DTEND;TZID=America/Chicago:20270101T030000
+SUMMARY:House Calls 'In The Round' NYE w/ Paul Woolford (Special Request)
+LOCATION:Thalia Hall\, 1807 S Allport St\, Chicago\, IL
+DESCRIPTION:$50. 21+. Info/tickets: https://19hz.info/eventlisting_CHI.php
+URL:https://19hz.info/eventlisting_CHI.php
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
 UID:7fe48fc90587b79b@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261231T220000
 DTEND;TZID=America/Chicago:20270101T040000
 SUMMARY:D.O.D\, Chris Luno b2b Gene Farris (NYE)
@@ -751,7 +585,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:0af568075bc73203@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20261231T220000
 DTEND;TZID=America/Chicago:20270101T040000
 SUMMARY:New Years Eve 2027 ft. Bushbaby
@@ -763,7 +597,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:ae33edd60beca8d6@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20270101T070000
 DTEND;TZID=America/Chicago:20270101T150000
 SUMMARY:Day One 2027: Patrick Topping\, DJ Tennis\, Jimi Jules\, Matroda\, 
@@ -776,7 +610,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:cf69ee35da634e46@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20270101T220000
 DTEND;TZID=America/Chicago:20270102T030000
 SUMMARY:LP Giobbi\, Joplyn\, DJ Lady D
@@ -787,7 +621,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:de530adbf6f07498@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20270102T220000
 DTEND;TZID=America/Chicago:20270103T030000
 SUMMARY:Odd Mob\, Murphy's Law\, Amal Nemer b2b Facu Baez
@@ -797,8 +631,22 @@ URL:https://19hz.info/eventlisting_CHI.php
 CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
+UID:f38672bf82d0b0ea@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20270102T220000
+DTEND;TZID=America/Chicago:20270103T050000
+SUMMARY:House Music Is Home: Derrick Carter\, Mike Dunn\, DJ Heather & more
+LOCATION:Sound-Bar\, 226 W Ontario St\, Chicago\, IL
+DESCRIPTION:Free with RSVP while available. 21+. Info/tickets: https://www.
+ eventbrite.com/e/house-music-is-home-w-derrick-carter-mike-dunn-dj-heather
+ -and-more-tickets-2005430372228
+URL:https://www.eventbrite.com/e/house-music-is-home-w-derrick-carter-mike-
+ dunn-dj-heather-and-more-tickets-2005430372228
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
 UID:36a52e37cc1c020c@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20270115T220000
 DTEND;TZID=America/Chicago:20270116T040000
 SUMMARY:House Music Is Home: Terry Hunter\, Mike Dunn\, Gene Hunt\, Julius 
@@ -812,7 +660,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:b47800c023c0eb52@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20270116T160000
 DTEND;TZID=America/Chicago:20270116T220000
 SUMMARY:A House Music Is Love Day Party: Beauty and The Beast (Psycho B\, G
@@ -825,8 +673,33 @@ URL:https://www.eventbrite.com/e/a-house-music-is-love-day-party-beauty-and
 CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
+UID:f255a687b43b832b@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20270116T190000
+DTEND;TZID=America/Chicago:20270116T233000
+SUMMARY:Tortured Soul Band Live w/ DJ David Sabat
+LOCATION:Bassline 2239\, 2239 S Michigan Ave\, Chicago\, IL
+DESCRIPTION:Live soulful house band. From $28.52. Info/tickets: https://www
+ .eventbrite.com/e/tortured-soul-band-live-tickets-2005351554482
+URL:https://www.eventbrite.com/e/tortured-soul-band-live-tickets-2005351554
+ 482
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
+UID:89a2a25db1936029@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20270116T220000
+DTEND;TZID=America/Chicago:20270117T030000
+SUMMARY:Dennis Cruz
+LOCATION:Cermak Hall\, 640 W Cermak Rd\, Chicago\, IL
+DESCRIPTION:Tech house. Info/tickets: https://19hz.info/eventlisting_CHI.ph
+ p
+URL:https://19hz.info/eventlisting_CHI.php
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
 UID:b14e53f5ded6c1e7@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20270319T220000
 DTEND;TZID=America/Chicago:20270320T030000
 SUMMARY:Bicep
@@ -837,7 +710,7 @@ CATEGORIES:House Music
 END:VEVENT
 BEGIN:VEVENT
 UID:e91acae611f6e2c2@chicago-house-calendar
-DTSTAMP:20261123T150944Z
+DTSTAMP:20261130T150844Z
 DTSTART;TZID=America/Chicago:20270424T190000
 DTEND;TZID=America/Chicago:20270424T220000
 SUMMARY:It's House Again: The Dopest Concert Ever
@@ -847,6 +720,18 @@ DESCRIPTION:House concert curated by Darryl Petty with seven vocalists. Fro
  opest-concert-ever-tickets-2004503697519
 URL:https://www.eventbrite.com/e/its-house-again-the-dopest-concert-ever-ti
  ckets-2004503697519
+CATEGORIES:House Music
+END:VEVENT
+BEGIN:VEVENT
+UID:9696990ff898553a@chicago-house-calendar
+DTSTAMP:20261130T150844Z
+DTSTART;TZID=America/Chicago:20270430T200000
+DTEND;TZID=America/Chicago:20270501T000000
+SUMMARY:Calvin Harris
+LOCATION:United Center\, 1901 W Madison St\, Chicago\, IL
+DESCRIPTION:Arena show. Info/tickets: https://19hz.info/eventlisting_CHI.ph
+ p
+URL:https://19hz.info/eventlisting_CHI.php
 CATEGORIES:House Music
 END:VEVENT
 END:VCALENDAR
