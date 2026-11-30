@@ -26,796 +26,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1a224d90654d55ab@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261123T170000
-DTEND;TZID=America/Chicago:20261123T220000
-SUMMARY:The Monday Night Experience: Pour After Four Mondays\, Hosted by Bi
- nkey
-LOCATION:Pitch & Pour Supper Club\, 1239 West Lake Street\, Chicago
-DESCRIPTION:Mondays never sounded so good! Live R&B\, karaoke\, special gue
- sts\, cocktails & good vibes in Chicago's West Loop. RSVP FREE!  Source: E
- ventbrite. Tickets/info: https://www.eventbrite.com/e/the-monday-night-exp
- erience-pour-after-four-mondays-hosted-by-binkey-tickets-2004847350394
-URL:https://www.eventbrite.com/e/the-monday-night-experience-pour-after-fou
- r-mondays-hosted-by-binkey-tickets-2004847350394
-END:VEVENT
-BEGIN:VEVENT
-UID:ab33cb526fd516be@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261123T200000
-DTEND;TZID=America/Chicago:20261123T230000
-SUMMARY:Jorja Smith
-LOCATION:Riviera Theatre\, 4746 N Racine Ave\, Chicago
-DESCRIPTION:R&B concert. 18+.  Source: Chicago Reader. Tickets/info: https:
- //chicagoreader.com/music/concert-preview/jorja-smith-riviera-theatre/
-URL:https://chicagoreader.com/music/concert-preview/jorja-smith-riviera-the
- atre/
-END:VEVENT
-BEGIN:VEVENT
-UID:dc754d7f7621f91d@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261123T200000
-DTEND;TZID=America/Chicago:20261124T020000
-SUMMARY:R&B Karaoke Mondays are Back @Bassline
-LOCATION:BASSLINE || 2239 - CHICAGO\, 2239 South Michigan Avenue\, Chicago
-DESCRIPTION:The Number #1 Monday Night R&B Karaoke Vibe in Chicago w/ a Hin
- t of Turn up has Returned to Bassline. Powered by Hollywood Ditty & Friend
- s  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/rb-karao
- ke-mondays-are-back-bassline-tickets-2002963566947
-URL:https://www.eventbrite.com/e/rb-karaoke-mondays-are-back-bassline-ticke
- ts-2002963566947
-END:VEVENT
-BEGIN:VEVENT
-UID:96d4853cfd138858@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261124T160000
-DTEND;TZID=America/Chicago:20261124T230000
-SUMMARY:R&B Sing a long
-LOCATION:YOURS CAFE & BISTRO\, 1115 South 5th Avenue\, Maywood
-DESCRIPTION:Sing your heart out and taco ’bout a Tuesday night you won’
- t forget!  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/
- rb-sing-a-long-tickets-2002921769931
-URL:https://www.eventbrite.com/e/rb-sing-a-long-tickets-2002921769931
-END:VEVENT
-BEGIN:VEVENT
-UID:78b543fcde16ceda@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261124T193000
-DTEND;TZID=America/Chicago:20261124T223000
-SUMMARY:JoJo: The High Road - 20 Years Unplugged
-LOCATION:Park West\, 322 W Armitage Ave\, Chicago
-DESCRIPTION:R&B/pop concert. Doors 6:30pm.  Source: Jam Productions. Ticket
- s/info: https://www.jamusa.com/venues/park-west
-URL:https://www.jamusa.com/venues/park-west
-END:VEVENT
-BEGIN:VEVENT
-UID:c759b05a6c1f6550@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261124T200000
-DTEND;TZID=America/Chicago:20261125T003000
-SUMMARY:TACO BOUT TUESDAY: R&B KARAOKE + GAME NIGHT
-LOCATION:S2 Grills - Maywood\, 1001 Roosevelt Road\, Maywood
-DESCRIPTION:Looking for a mature night?!!  Get ready to enjoy some tacos\, 
- good music\, drinks and your friends!  Source: Eventbrite. Tickets/info: h
- ttps://www.eventbrite.com/e/taco-bout-tuesday-rb-karaoke-game-night-ticket
- s-1999123025785
-URL:https://www.eventbrite.com/e/taco-bout-tuesday-rb-karaoke-game-night-ti
- ckets-1999123025785
-END:VEVENT
-BEGIN:VEVENT
-UID:a9945db1524d4702@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261124T220000
-DTEND;TZID=America/Chicago:20261125T020000
-SUMMARY:DND - Tuesdays Are For Drake
-LOCATION:Bar Tabu\, 401 North Morgan Street\, Chicago
-DESCRIPTION:Join us every Tuesday night as we play Drake’s hits all night
-  long\, along with curated selections to keep the energy flowing.  Source:
-  Eventbrite. Tickets/info: https://www.eventbrite.com/e/dnd-tuesdays-are-f
- or-drake-tickets-1999617202882
-URL:https://www.eventbrite.com/e/dnd-tuesdays-are-for-drake-tickets-1999617
- 202882
-END:VEVENT
-BEGIN:VEVENT
-UID:33fb9af3cf7dadb0@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261124T230000
-DTEND;TZID=America/Chicago:20261125T020000
-SUMMARY:Baddies Block Party at Charlie's Chicago
-LOCATION:Charlie's Chicago\, 3726 N. Broadway St.\, Chicago
-DESCRIPTION:Reggaeton\, R&B\, hip hop and bachata house every Tuesday at 11
-  PM with Sapphire Feliciano & Persephone Brooklyn. Free RSVP. 21+.  Source
- : Eventbrite. Tickets/info: https://www.eventbrite.com/e/baddies-block-par
- ty-at-charlies-chicago-tickets-2003862604994
-URL:https://www.eventbrite.com/e/baddies-block-party-at-charlies-chicago-ti
- ckets-2003862604994
-END:VEVENT
-BEGIN:VEVENT
-UID:6bf5b9c44c24780c@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261125T180000
-DTEND;TZID=America/Chicago:20261126T000000
-SUMMARY:DeeJayVu Black Wednesday at Vu Rooftop
-LOCATION:VU\, 133 E. Cermak\, Chicago
-DESCRIPTION:Join Chicago's sexiest socialites on one of Downtown Chicago's 
- largest rooftops  Source: Eventbrite. Tickets/info: https://www.eventbrite
- .com/e/deejayvu-black-wednesday-at-vu-rooftop-tickets-2003721963331
-URL:https://www.eventbrite.com/e/deejayvu-black-wednesday-at-vu-rooftop-tic
- kets-2003721963331
-END:VEVENT
-BEGIN:VEVENT
-UID:1f4971e21d45efb2@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261125T190000
-DTEND;TZID=America/Chicago:20261125T230000
-SUMMARY:WORD GOT OUT
-LOCATION:Brick's Night Club\, 4422 West Madison Street\, Chicago
-DESCRIPTION:Word Got Out Open Mic. Every last Wednesday\, 7–11 PM. Perfor
- m\, get judged\, win prizes\, and discover Chicago's next stars.  Source: 
- Eventbrite. Tickets/info: https://www.eventbrite.com/e/word-got-out-ticket
- s-1996879132239
-URL:https://www.eventbrite.com/e/word-got-out-tickets-1996879132239
-END:VEVENT
-BEGIN:VEVENT
-UID:3e3667e769068339@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261125T200000
-DTEND;TZID=America/Chicago:20261126T020000
-SUMMARY:Live On Ogden Black Wednesday ( R&B Live Band Karaoke )
-LOCATION:Kashmir\, 160 North Ogden Avenue\, Chicago
-DESCRIPTION:Chicago\, pull up to Kashmir for a Live Band Karaoke R&B night 
- with NDA. Grab the mic\, sing your favorite R&B hits\, and rock the stage!
-   Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/live-on-o
- gden-black-wednesday-rb-live-band-karaoke-tickets-2004966136687
-URL:https://www.eventbrite.com/e/live-on-ogden-black-wednesday-rb-live-band
- -karaoke-tickets-2004966136687
-END:VEVENT
-BEGIN:VEVENT
-UID:ceebc3313deea5ac@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261125T210000
-DTEND;TZID=America/Chicago:20261126T040000
-SUMMARY:Black Wednesday: 3rd Annual All-Black Attire @ RocBar  9PM-4AM
-LOCATION:ROCBAR\, 25 West Hubbard Street\, Chicago
-DESCRIPTION:We are taking over RocBar for our 3rd annual All-Black Attire e
- vent! Come dressed fresh and dance all night to Afrobeats and R&B  Source:
-  Eventbrite. Tickets/info: https://www.eventbrite.com/e/black-wednesday-3r
- d-annual-all-black-attire-rocbar-9pm-4am-tickets-2002312640007
-URL:https://www.eventbrite.com/e/black-wednesday-3rd-annual-all-black-attir
- e-rocbar-9pm-4am-tickets-2002312640007
-END:VEVENT
-BEGIN:VEVENT
-UID:ab554abe6717cb2f@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261126T203000
-DTEND;TZID=America/Chicago:20261127T000000
-SUMMARY:R&B Karaoke Experience featuring LIVE BAND
-LOCATION:Vibez Cocktail Lounge\, 11 N 5th Ave\, Maywood
-DESCRIPTION:Get ready to belt out your favorite R&B jams with a live band b
- acking you up all night!  Source: Eventbrite. Tickets/info: https://www.ev
- entbrite.com/e/rb-karaoke-experience-featuring-live-band-tickets-200420626
- 4890
-URL:https://www.eventbrite.com/e/rb-karaoke-experience-featuring-live-band-
- tickets-2004206264890
-END:VEVENT
-BEGIN:VEVENT
-UID:6e5069d61cb65644@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261126T220000
-DTEND;TZID=America/Chicago:20261127T040000
-SUMMARY:KO’s Playlist: Afrobeats and R&B Thanksgiving Day at Galeria 10PM
- -4AM
-LOCATION:Galeria Chicago\, 9 West Division Street\, Chicago
-DESCRIPTION:Thanksgiving dinner\, then the dance floor! KO’s Playlist tak
- es over Galeria with Afrobeats\, Amapiano & R&B from 10PM–4AM.  Source: 
- Eventbrite. Tickets/info: https://www.eventbrite.com/e/kos-playlist-afrobe
- ats-and-rb-thanksgiving-day-at-galeria-10pm-4am-tickets-2003032972541
-URL:https://www.eventbrite.com/e/kos-playlist-afrobeats-and-rb-thanksgiving
- -day-at-galeria-10pm-4am-tickets-2003032972541
-END:VEVENT
-BEGIN:VEVENT
-UID:5f643ac0a2b1f9b7@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261126T220000
-DTEND;TZID=America/Chicago:20261127T040000
-SUMMARY:Status Thursdays
-LOCATION:Icon Bar & Lounge\, 2247 North Lincoln Avenue\, Chicago
-DESCRIPTION:Chicago’s hottest Thursday night is here—where Latin heat m
- eets hip-hop energy every single week. Join us at Icon Bar and Lounge  Sou
- rce: Eventbrite. Tickets/info: https://www.eventbrite.com/e/status-thursda
- ys-tickets-2003413705323
-URL:https://www.eventbrite.com/e/status-thursdays-tickets-2003413705323
-END:VEVENT
-BEGIN:VEVENT
-UID:dca30a4607c6e93b@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T180000
-DTEND;TZID=America/Chicago:20261127T210000
-SUMMARY:R&B/ Soul Night presented by The Stony Island Arts Bank
-LOCATION:Stony Island Arts Bank\, 6760 South Stony Island Avenue\, Chicago
-DESCRIPTION:Join us for a night of art\, drinks and\, connection.  Source: 
- Eventbrite. Tickets/info: https://www.eventbrite.com/e/rb-soul-night-prese
- nted-by-the-stony-island-arts-bank-tickets-2004851382454
-URL:https://www.eventbrite.com/e/rb-soul-night-presented-by-the-stony-islan
- d-arts-bank-tickets-2004851382454
-END:VEVENT
-BEGIN:VEVENT
-UID:442cd176eaa70550@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T180000
-DTEND;TZID=America/Chicago:20261127T193000
-SUMMARY:UNPLUGGED R&B KARAOKE EXPERIENCE
-LOCATION:VIEW Restaurant & Experience\, 1701 Roosevelt Road\, Broadview
-DESCRIPTION:Get ready to vibe and sing your heart out with some smooth R&B 
- tunes in a chill\, unplugged setting.  Source: Eventbrite. Tickets/info: h
- ttps://www.eventbrite.com/e/unplugged-rb-karaoke-experience-tickets-199181
- 7469670
-URL:https://www.eventbrite.com/e/unplugged-rb-karaoke-experience-tickets-19
- 91817469670
-END:VEVENT
-BEGIN:VEVENT
-UID:f55a13ba3566eb89@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T190000
-DTEND;TZID=America/Chicago:20261127T230000
-SUMMARY:The Juke Joint Presents: The Eras of Culture
-LOCATION:Pitch & Pour Supper Club\, 1239 W Lake St\, Chicago
-DESCRIPTION:Themed night of 70s-2000s Black music and style\, with 90s/2000
- s hip hop and R&B.  Source: EventNoire. Tickets/info: https://events.event
- noire.com/e/jukejointpresent/tickets
-URL:https://events.eventnoire.com/e/jukejointpresent/tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:bb98cc1cf8393ad4@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T200000
-DTEND;TZID=America/Chicago:20261127T230000
-SUMMARY:CHICAGO RNB SING ALONG PAINT & SIP “ERYKAH BADU” vs. “LAURYN 
- HILL”
-LOCATION:Sonder Exchange\, 6534 South Ashland Avenue\, Chicago
-DESCRIPTION:CHICAGO 35+… WE OUTSIDE BLACK FRIDAY!  Badu vs. Lauryn! Grab 
- your crew\, pour up & sing like you wrote it!  Source: Eventbrite. Tickets
- /info: https://www.eventbrite.com/e/chicago-rnb-sing-along-paint-sip-eryka
- h-badu-vs-lauryn-hill-tickets-2003838024473
-URL:https://www.eventbrite.com/e/chicago-rnb-sing-along-paint-sip-erykah-ba
- du-vs-lauryn-hill-tickets-2003838024473
-END:VEVENT
-BEGIN:VEVENT
-UID:64b687772eaf41d5@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T210000
-DTEND;TZID=America/Chicago:20261128T020000
-SUMMARY:Poetic JustUS : "Free Poetry Jam + After Party"
-LOCATION:952 W Fulton Market\, 952 West Fulton Market\, Chicago
-DESCRIPTION:Not the traditional R&B songs you hear often. We are playing th
- ose cuts you forgot about.  Source: Eventbrite. Tickets/info: https://www.
- eventbrite.com/e/poetic-justus-free-poetry-jam-after-party-tickets-2004873
- 697198
-URL:https://www.eventbrite.com/e/poetic-justus-free-poetry-jam-after-party-
- tickets-2004873697198
-END:VEVENT
-BEGIN:VEVENT
-UID:64aafdb4d9f02188@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T210000
-DTEND;TZID=America/Chicago:20261128T023000
-SUMMARY:Suite Noir: Black. Friday Night
-LOCATION:The Sinclair\, 17 N Wabash Ave\, Chicago
-DESCRIPTION:Upscale monochrome-dress Friday night party.  Source: EventNoir
- e. Tickets/info: https://events.eventnoire.com/e/suitenoir/tickets
-URL:https://events.eventnoire.com/e/suitenoir/tickets
-END:VEVENT
-BEGIN:VEVENT
-UID:d5c3378f9b30b56b@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T220000
-DTEND;TZID=America/Chicago:20261128T040000
-SUMMARY:Fridays at ICON/ w guest appearance Karlie Redd
-LOCATION:Icon Bar & Lounge\, 2247 North Lincoln Avenue\, Chicago
-DESCRIPTION:Start your weekend the right way at icon bar and lounge )—the
-  premier Friday night destination at Icon Bar & Lounge.  Source: Eventbrit
- e. Tickets/info: https://www.eventbrite.com/e/fridays-at-icon-w-guest-appe
- arance-karlie-redd-tickets-2004314760403
-URL:https://www.eventbrite.com/e/fridays-at-icon-w-guest-appearance-karlie-
- redd-tickets-2004314760403
-END:VEVENT
-BEGIN:VEVENT
-UID:b483e36df1bd5766@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T220000
-DTEND;TZID=America/Chicago:20261128T020000
-SUMMARY:Function Fridays@ ERA Social Club  | DJs\, Vibes\, & Nightlife Ener
- gy
-LOCATION:Era Social Club\, 416 South Clark Street\, Chicago
-DESCRIPTION:No more asking “What’s the move?” it’s here. Good music
- \, even better people\, and zero cover with RSVP . Come solo or bring your
-  crew!  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/fun
- ction-fridays-era-social-club-djs-vibes-nightlife-energy-tickets-199182170
- 2330
-URL:https://www.eventbrite.com/e/function-fridays-era-social-club-djs-vibes
- -nightlife-energy-tickets-1991821702330
-END:VEVENT
-BEGIN:VEVENT
-UID:f4d9e3b4d103dce3@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T220000
-DTEND;TZID=America/Chicago:20261128T020000
-SUMMARY:SILENT PARTY CHICAGO | R&B\, Hip-Hop & Twerk Every Last Friday
-LOCATION:the bar 10 DOORS\, 1251 West Taylor Street\, Chicago
-DESCRIPTION:Chicago’s sexiest Silent Party  R&B\, Hip-Hop\, Dance & Twerk
-  — every last Friday at Bar 10 Doors. RSVP NOW! Table reservations are a
- vailable.  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/
- silent-party-chicago-rb-hip-hop-twerk-every-last-friday-tickets-1995858706
- 117
-URL:https://www.eventbrite.com/e/silent-party-chicago-rb-hip-hop-twerk-ever
- y-last-friday-tickets-1995858706117
-END:VEVENT
-BEGIN:VEVENT
-UID:f89e3b55f37b170c@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T220000
-DTEND;TZID=America/Chicago:20261128T020000
-SUMMARY:XOXO: (R&B\, Twerk\, Slow Jamz)
-LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
-DESCRIPTION:CHICAGO! Your Friday night R&B fix! Good drinks\, sexy vibes\, 
- twerk anthems & slow jamz. Every 2nd & 4th Friday at Bar 22!  Source: Even
- tbrite. Tickets/info: https://www.eventbrite.com/e/xoxo-rb-twerk-slow-jamz
- -tickets-2004805910446
-URL:https://www.eventbrite.com/e/xoxo-rb-twerk-slow-jamz-tickets-2004805910
- 446
-END:VEVENT
-BEGIN:VEVENT
-UID:af8555a7322f3211@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T220000
-DTEND;TZID=America/Chicago:20261128T020000
-SUMMARY:XOXO: THE REMIX (R&B • Hip-Hop • Remixes & Classics)
-LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
-DESCRIPTION:R&B\, Twerk & Slow Jamz all night. Drinks\, food\, sexy vibes &
-  nonstop energy. XOXO Fridays at Bar 22.  Source: Eventbrite. Tickets/info
- : https://www.eventbrite.com/e/xoxo-the-remix-rb-hip-hop-remixes-classics-
- tickets-2004001270747
-URL:https://www.eventbrite.com/e/xoxo-the-remix-rb-hip-hop-remixes-classics
- -tickets-2004001270747
-END:VEVENT
-BEGIN:VEVENT
-UID:68f8a1f586fbe2c8@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T223000
-DTEND;TZID=America/Chicago:20261128T020000
-SUMMARY:Black Friday Party Juke Vs Hip Hop (Chicago) Hubbard Inn
-LOCATION:Hubbard Inn\, 110 West Hubbard Street\, Chicago
-DESCRIPTION:Hottest Party in Chicago! Multiple Floor Event!\nBlack Friday N
- ight Black Attire strongly suggested! From $13.64.  Source: Eventbrite. Ti
- ckets/info: https://www.eventbrite.com/e/black-friday-party-juke-vs-hip-ho
- p-chicago-hubbard-inn-tickets-2004985989066
-URL:https://www.eventbrite.com/e/black-friday-party-juke-vs-hip-hop-chicago
- -hubbard-inn-tickets-2004985989066
-END:VEVENT
-BEGIN:VEVENT
-UID:426c8cf19554a1b8@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261127T230000
-DTEND;TZID=America/Chicago:20261128T040000
-SUMMARY:Afro Fusion Friday : Afrobeats\, Hiphop\, Dancehall\, Soca
-LOCATION:Le Nocturne Chicago\, 4810 North Broadway\, Chicago
-DESCRIPTION:The Most Diverse International Party In Chicago.  Source: Event
- brite. Tickets/info: https://www.eventbrite.com/e/afro-fusion-friday-afrob
- eats-hiphop-dancehall-soca-tickets-2003076266033
-URL:https://www.eventbrite.com/e/afro-fusion-friday-afrobeats-hiphop-danceh
- all-soca-tickets-2003076266033
-END:VEVENT
-BEGIN:VEVENT
-UID:6c5babecada012b4@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T183000
-DTEND;TZID=America/Chicago:20261128T230000
-SUMMARY:"POST WORTHY" FEAT  LOOZE CANNON  AKA BIG MICHAEL MICHAEL"+  VIRAL 
- FRIENDS
-LOCATION:CONTENT HOUSE\, 1845 w Carroll ave\, CHICAGO
-DESCRIPTION:Get ready for a wild night with Looze Cannon aka Big Michael Mi
- chael and friends bringing the vibes live and loud.  Source: Eventbrite. T
- ickets/info: https://www.eventbrite.com/e/post-worthy-feat-looze-cannon-ak
- a-big-michael-michael-viral-friends-tickets-2004151974506
-URL:https://www.eventbrite.com/e/post-worthy-feat-looze-cannon-aka-big-mich
- ael-michael-viral-friends-tickets-2004151974506
-END:VEVENT
-BEGIN:VEVENT
-UID:51f37ba988a529b1@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T183000
-DTEND;TZID=America/Chicago:20261128T223000
-SUMMARY:Gnarls Barkley with Duckwrth
-LOCATION:House of Blues Chicago\, 329 N Dearborn St\, Chicago
-DESCRIPTION:To Whom It Still Concerns Tour.  Source: Ticketmaster/Live Nati
- on. Tickets/info: https://www.livenation.com/event/vv178Z_3GkHNxTiS/gnarls
- -barkley-to-whom-it-still-concerns-tour
-URL:https://www.livenation.com/event/vv178Z_3GkHNxTiS/gnarls-barkley-to-who
- m-it-still-concerns-tour
-END:VEVENT
-BEGIN:VEVENT
-UID:19ec250547a1fe29@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T183000
-DTEND;TZID=America/Chicago:20261128T220000
-SUMMARY:Soulful Holiday Lights Trolley  Celebrating  Motown\, R& B & House
-LOCATION:230 W North Ave\, 230 West North Avenue\, Chicago
-DESCRIPTION:WE ARE BACK BY POPULAR DEMAND ! ARE YOU READY TO SING SOME MOTO
- WN\, R?  MEET US FOR SOME MUCH NEEDED FUN AND BE SAFE DOING IT  Source: E
- ventbrite. Tickets/info: https://www.eventbrite.com/e/soulful-holiday-ligh
- ts-trolley-celebrating-motown-r-b-house-tickets-1997633916820
-URL:https://www.eventbrite.com/e/soulful-holiday-lights-trolley-celebrating
- -motown-r-b-house-tickets-1997633916820
-END:VEVENT
-BEGIN:VEVENT
-UID:016734fa3b0cd9bb@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T184500
-DTEND;TZID=America/Chicago:20261128T230000
-SUMMARY:RNB Friendsgiving + Fireworks Indoor Yacht Party (3 Levels) Chicago
-LOCATION:Burnham Harbor S Dock - Anita Dee 2 - Temporary Docking Area\, 155
- 9 S Lakeshore drive\, Chicago
-DESCRIPTION:Grab your Crew & Head to the yacht for the hottest party in the
-  city on a three level indoor/outdoor yacht! FT: Special Guest DJ Nehpets 
- From $55.20.  Source: Eventbrite. Tickets/info: https://www.eventbrite.com
- /e/rnb-friendsgiving-fireworks-indoor-yacht-party-3-levels-chicago-tickets
- -1999389319276
-URL:https://www.eventbrite.com/e/rnb-friendsgiving-fireworks-indoor-yacht-p
- arty-3-levels-chicago-tickets-1999389319276
-END:VEVENT
-BEGIN:VEVENT
-UID:9c3b83c2a7e37a6d@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T184500
-DTEND;TZID=America/Chicago:20261128T230000
-SUMMARY:RNB Friendsgiving Indoor Yacht Party (3 Levels) Chicago
-LOCATION:Burnham Harbor S Dock - Anita Dee 2 - Temporary Docking Area\, 155
- 9 S Lakeshore drive\, Chicago
-DESCRIPTION:Grab your Crew & Head to the yacht for the hottest party in the
-  city on a three level indoor/outdoor yacht! FT: Special Guest DJ Nehpets 
-  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/rnb-friend
- sgiving-indoor-yacht-party-3-levels-chicago-tickets-1999389319276
-URL:https://www.eventbrite.com/e/rnb-friendsgiving-indoor-yacht-party-3-lev
- els-chicago-tickets-1999389319276
-END:VEVENT
-BEGIN:VEVENT
-UID:7f21fdf682e447c8@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T190000
-DTEND;TZID=America/Chicago:20261128T230000
-SUMMARY:2Dead Boyz x The Underachievers
-LOCATION:Avondale Music Hall\, 3342 N Milwaukee Ave\, Chicago
-DESCRIPTION:Hip hop concert.  Source: Avondale Music Hall. Tickets/info: ht
- tps://www.avondalemusichall.com/events/2dead-boyz-x-the-underachievers
-URL:https://www.avondalemusichall.com/events/2dead-boyz-x-the-underachiever
- s
-END:VEVENT
-BEGIN:VEVENT
-UID:fe9df1741d140a7e@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T200000
-DTEND;TZID=America/Chicago:20261129T010000
-SUMMARY:A Night OFF: R&B Soiree  (Art Exhibition)
-LOCATION:Chez Event Venue\, 247 East Ontario Street\, Chicago
-DESCRIPTION:An upscale evening of R&B\, art\, elegance\, style\, culture an
- d meaningful connections at Chicago's beautiful Chez Venue.  Source: Event
- brite. Tickets/info: https://www.eventbrite.com/e/a-night-off-rb-soiree-ar
- t-exhibition-tickets-2000234063930
-URL:https://www.eventbrite.com/e/a-night-off-rb-soiree-art-exhibition-ticke
- ts-2000234063930
-END:VEVENT
-BEGIN:VEVENT
-UID:1d51bc32353aa3cd@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T200000
-DTEND;TZID=America/Chicago:20261129T020000
-SUMMARY:All Black R&B Lemon Drop fest
-LOCATION:Jamaica Jerk Villa\, 642- 648 West 79th Street\, Chicago
-DESCRIPTION:Get ready to vibe all night with smooth R&B jams and lemon drop
-  cocktails for a chill\, unforgettable night. Text 1 708-973-4976 for bday
- s  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/all-blac
- k-rb-lemon-drop-fest-tickets-2002978451467
-URL:https://www.eventbrite.com/e/all-black-rb-lemon-drop-fest-tickets-20029
- 78451467
-END:VEVENT
-BEGIN:VEVENT
-UID:c168f4a37f449f16@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T200000
-DTEND;TZID=America/Chicago:20261129T020000
-SUMMARY:SIGNATURE SATURDAYS
-LOCATION:Mikes Place Sports Bar & Grill\, 6319 Roosevelt Road\, Berwyn
-DESCRIPTION:SIGNATURE SATURDAYS @ MIKES PLACE! 7P-12A!  Source: Eventbrite.
-  Tickets/info: https://www.eventbrite.com/e/signature-saturdays-tickets-16
- 77102943049
-URL:https://www.eventbrite.com/e/signature-saturdays-tickets-1677102943049
-END:VEVENT
-BEGIN:VEVENT
-UID:20351283bf810fac@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T210000
-DTEND;TZID=America/Chicago:20261129T020000
-SUMMARY:DoNskI ENT PRESENTS STAR POWER SATURDAYS THE HOTTEST DANCE PARTY IN
-  CHICAGO
-LOCATION:THE BAR 10 DOORS\, 1251 West Taylor Street\, Chicago
-DESCRIPTION:Get ready to light up the dance floor and party like a star thi
- s Saturday in Chicago - DoNskI ENT brings the heat!  Source: Eventbrite. T
- ickets/info: https://www.eventbrite.com/e/donski-ent-presents-star-power-s
- aturdays-the-hottest-dance-party-in-chicago-tickets-1983159794330
-URL:https://www.eventbrite.com/e/donski-ent-presents-star-power-saturdays-t
- he-hottest-dance-party-in-chicago-tickets-1983159794330
-END:VEVENT
-BEGIN:VEVENT
-UID:e07178040bf8cb6e@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T210000
-DTEND;TZID=America/Chicago:20261129T020000
-SUMMARY:MOOD SATURDAY'S
-LOCATION:etc.\, 404 South Wells Street\, Chicago
-DESCRIPTION:Late Nights. Right Mood.  Every Saturday at ETC. R&B vibes\, fe
- atured artists\, handcrafted cocktails & high fashion. 9PM–2AM.  Source:
-  Eventbrite. Tickets/info: https://www.eventbrite.com/e/mood-saturdays-tic
- kets-2004623481797
-URL:https://www.eventbrite.com/e/mood-saturdays-tickets-2004623481797
-END:VEVENT
-BEGIN:VEVENT
-UID:76e105003b2dd747@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T210000
-DTEND;TZID=America/Chicago:20261129T020000
-SUMMARY:Saturday Nights at Renaissance Patio R&B Party
-LOCATION:The Renaissance Bronzville\, 4641 South King Drive\, Chicago
-DESCRIPTION:Every Saturday Night\, Let's have fun with Chicago best DJ's an
- d people.  The Patio party series will be lit with R&B and the music we lo
- ve.  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/saturd
- ay-nights-at-renaissance-patio-rb-party-tickets-1987094572357
-URL:https://www.eventbrite.com/e/saturday-nights-at-renaissance-patio-rb-pa
- rty-tickets-1987094572357
-END:VEVENT
-BEGIN:VEVENT
-UID:42697d91c1654b8f@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T030000
-SUMMARY:ALL THE FEELS: Chicago (R&B • Trap Soul • Slow Jams)
-LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
-DESCRIPTION:Chicago’s Saturday night vibe. R&B\, Trap Soul & Slow Jams al
- l night at Bar 22. Good music\, good energy\, no skips. Perfect for large 
- parties!  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/a
- ll-the-feels-chicago-rb-trap-soul-slow-jams-tickets-2003491336520
-URL:https://www.eventbrite.com/e/all-the-feels-chicago-rb-trap-soul-slow-ja
- ms-tickets-2003491336520
-END:VEVENT
-BEGIN:VEVENT
-UID:2c02d5e0383fe8cc@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T020000
-SUMMARY:ALL THE FEELS: LOVE\, LIES & LATE NIGHTS (R&B • Heartbreak • To
- xic Hits)
-LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
-DESCRIPTION:Chicago's ultimate R&B silent party. Love songs\, heartbreak an
- thems\, toxic classics\, and late-night vibes.  Source: Eventbrite. Ticket
- s/info: https://www.eventbrite.com/e/all-the-feels-love-lies-late-nights-r
- b-heartbreak-toxic-hits-tickets-2004038609428
-URL:https://www.eventbrite.com/e/all-the-feels-love-lies-late-nights-rb-hea
- rtbreak-toxic-hits-tickets-2004038609428
-END:VEVENT
-BEGIN:VEVENT
-UID:6a2adc7835a9c3b3@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T030000
-SUMMARY:HueNique Saturdays - Chicago's #1 Sold Out Hip Hop & R&B
-LOCATION:Hue Chicago\, 67 East Cermak Road\, Chicago
-DESCRIPTION:#1 Saturday Night Party with all the vibes\, Hip Hop \, R&B and
-  Afrobeats.  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/
- e/huenique-saturdays-chicagos-1-sold-out-hip-hop-rb-tickets-2004788763158
-URL:https://www.eventbrite.com/e/huenique-saturdays-chicagos-1-sold-out-hip
- -hop-rb-tickets-2004788763158
-END:VEVENT
-BEGIN:VEVENT
-UID:65b4413486abf4d5@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T020000
-SUMMARY:SILENT "LOVERS & FRIENDS" CHICAGO (R&B\, Twerk & Slow Jams)
-LOCATION:The Sinclair Chicago Event Venue\, 17 North Wabash Avenue\, Chicag
- o
-DESCRIPTION:Get ready for 3 channels of R&B\, Trap & Twerk vibes at Sinclai
- r.  Celebrate love\, good music & great energy. Grab your tickets now!  So
- urce: Eventbrite. Tickets/info: https://www.eventbrite.com/e/silent-lovers
- -friends-chicago-rb-twerk-slow-jams-tickets-2003491431805
-URL:https://www.eventbrite.com/e/silent-lovers-friends-chicago-rb-twerk-slo
- w-jams-tickets-2003491431805
-END:VEVENT
-BEGIN:VEVENT
-UID:cac004afc71539e5@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T020000
-SUMMARY:SILENT PARTY CHICAGO "HOL' ON LEMME GET IT" (Trap\, Twerk\, Ratchet
-  Anthems)
-LOCATION:The Sinclair Chicago Event Venue\, 17 North Wabash Avenue\, Chicag
- o
-DESCRIPTION:Get ready for 3 channels of R&B\, Trap & Twerk vibes at Sinclai
- r.  Celebrate love\, good music & great energy. Grab your tickets now!  So
- urce: Eventbrite. Tickets/info: https://www.eventbrite.com/e/silent-party-
- chicago-hol-on-lemme-get-it-trap-twerk-ratchet-anthems-tickets-20040007231
- 09
-URL:https://www.eventbrite.com/e/silent-party-chicago-hol-on-lemme-get-it-t
- rap-twerk-ratchet-anthems-tickets-2004000723109
-END:VEVENT
-BEGIN:VEVENT
-UID:2b36df8b471ebdf9@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T030000
-SUMMARY:Soiree Saturdays @ Chalet: Vibes and Music
-LOCATION:Chalet\, 228 West Chicago Avenue\, Chicago
-DESCRIPTION:Come join us every Saturday at Chalet for a night filled with g
- ood vibes\, beautiful people\, and great music.  Source: Eventbrite. Ticke
- ts/info: https://www.eventbrite.com/e/soiree-saturdays-chalet-vibes-and-mu
- sic-tickets-2004721823941
-URL:https://www.eventbrite.com/e/soiree-saturdays-chalet-vibes-and-music-ti
- ckets-2004721823941
-END:VEVENT
-BEGIN:VEVENT
-UID:5f023ba0ff53cdc4@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T020000
-SUMMARY:Thanksgiving Weekend Blackout Saturday
-LOCATION:Sinclair\, 17 N Wabash\, Chicago
-DESCRIPTION:Hip hop & Rnb \, Sexy & Fly Crowd  Source: Eventbrite. Tickets/
- info: https://www.eventbrite.com/e/thanksgiving-weekend-blackout-saturday-
- tickets-2004429385249
-URL:https://www.eventbrite.com/e/thanksgiving-weekend-blackout-saturday-tic
- kets-2004429385249
-END:VEVENT
-BEGIN:VEVENT
-UID:a4e59115f4f878be@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T220000
-DTEND;TZID=America/Chicago:20261129T020000
-SUMMARY:✨ R&B Saturdays: A Night of Soul & Vibes ✨
-LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
-DESCRIPTION:Experience smooth R&B\, great vibes\, and unforgettable energy 
- this Saturday night music\, mingling\, and memories await. Drink & Food Sp
- ecials!  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/rb
- -saturdays-a-night-of-soul-vibes-tickets-1979956734893
-URL:https://www.eventbrite.com/e/rb-saturdays-a-night-of-soul-vibes-tickets
- -1979956734893
-END:VEVENT
-BEGIN:VEVENT
-UID:559f41c0e8f87a8a@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261128T230000
-DTEND;TZID=America/Chicago:20261129T050000
-SUMMARY:Afro Fusion Saturday : Afrobeats\, Hiphop\, Dancehall\, Soca
-LOCATION:Le Nocturne Chicago\, 4810 North Broadway\, Chicago
-DESCRIPTION:The Most Diverse International Party In Chicago  Source: Eventb
- rite. Tickets/info: https://www.eventbrite.com/e/afro-fusion-saturday-afro
- beats-hiphop-dancehall-soca-tickets-2003076367336
-URL:https://www.eventbrite.com/e/afro-fusion-saturday-afrobeats-hiphop-danc
- ehall-soca-tickets-2003076367336
-END:VEVENT
-BEGIN:VEVENT
-UID:8c2368eeae0421f1@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261129T120000
-DTEND;TZID=America/Chicago:20261129T170000
-SUMMARY:CHICAGO OFFICIAL R&B BRUNCH AND DAY PARTY SERIES!
-LOCATION:1612 W Division St\, 1612 West Division Street\, Chicago
-DESCRIPTION:SERVICING THE COMMUNITY WITH AN UPSCALE LUXURY BRUNCH EXPERIENC
- E FOR PROFESSIONALS!  Source: Eventbrite. Tickets/info: https://www.eventb
- rite.com/e/chicago-official-rb-brunch-and-day-party-series-tickets-1978160
- 896492
-URL:https://www.eventbrite.com/e/chicago-official-rb-brunch-and-day-party-s
- eries-tickets-1978160896492
-END:VEVENT
-BEGIN:VEVENT
-UID:276be40c8c5b1c9d@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261129T120000
-DTEND;TZID=America/Chicago:20261129T180000
-SUMMARY:Sip\, Sing & Brunch | R&B Sing-Along Day Party
-LOCATION:3420 W Roosevelt Rd\, 3420 West Roosevelt Road\, Chicago
-DESCRIPTION:Join us for an unforgettable Sunday of buffet-style brunch\, R&
- B sing-alongs\, complimentary open bar\, and day party vibes at Visions Ca
- fé!  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/sip-s
- ing-brunch-rb-sing-along-day-party-tickets-2003934440857
-URL:https://www.eventbrite.com/e/sip-sing-brunch-rb-sing-along-day-party-ti
- ckets-2003934440857
-END:VEVENT
-BEGIN:VEVENT
-UID:3498ec0709e4d515@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261129T150000
-DTEND;TZID=America/Chicago:20261129T200000
-SUMMARY:Sunday  Funday Day Party @ POINT & FEATHER 11/29
-LOCATION:Point & Feather\, 113 West Hubbard Street\, Chicago
-DESCRIPTION:Join us for Sunday Funday at Point & Feather on November 29\, 2
- 026\, from 3–8 PM. Enjoy an afternoon of Afrobeats\, Amapiano\, R&B\, Da
- ncehall\, a  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/
- e/sunday-funday-day-party-point-feather-1129-tickets-2003209489508
-URL:https://www.eventbrite.com/e/sunday-funday-day-party-point-feather-1129
- -tickets-2003209489508
-END:VEVENT
-BEGIN:VEVENT
-UID:e506ec6d253f3939@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261129T150000
-DTEND;TZID=America/Chicago:20261129T200000
-SUMMARY:Sunday  Funday: Afrobeats\, R&B & Amapiano Day Party @ POINT & FEAT
- HER 11/29
-LOCATION:Point & Feather\, 113 West Hubbard Street\, Chicago
-DESCRIPTION:Join us for Sunday Funday at Point & Feather on November 29\, 2
- 026\, from 3–8 PM. Enjoy an afternoon of Afrobeats\, Amapiano\, R&B\, Da
- ncehall\, a  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/
- e/sunday-funday-afrobeats-rb-amapiano-day-party-point-feather-1129-tickets
- -2003209489508
-URL:https://www.eventbrite.com/e/sunday-funday-afrobeats-rb-amapiano-day-pa
- rty-point-feather-1129-tickets-2003209489508
-END:VEVENT
-BEGIN:VEVENT
-UID:92131c69edf3aa26@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261129T160000
-DTEND;TZID=America/Chicago:20261129T180000
-SUMMARY:90'S R&B Sing-Along +Plus Candle Making!
-LOCATION:3414 W Foster Ave\, 3414 West Foster Avenue\, Chicago
-DESCRIPTION:Groove to your favorite 90's R&B jams while getting crafty with
-  candle making!  Perfect for a girls' night out or a unique date night!  S
- ource: Eventbrite. Tickets/info: https://www.eventbrite.com/e/90s-rb-sing-
- along-plus-candle-making-tickets-1981387193433
-URL:https://www.eventbrite.com/e/90s-rb-sing-along-plus-candle-making-ticke
- ts-1981387193433
-END:VEVENT
-BEGIN:VEVENT
-UID:dc6ba2dfc4cbc9a7@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261129T160000
-DTEND;TZID=America/Chicago:20261129T210000
-SUMMARY:R&B SUNDAYS: SUNDAY FUNDAY at BAR 22 (R&B • Vibes • Drinks)
-LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
-DESCRIPTION:Your new Sunday move. R&B\, drinks\, food & nonstop vibes at BA
- R 22. Pull up 4–9PM and close the weekend out right.  Source: Eventbrite
- . Tickets/info: https://www.eventbrite.com/e/rb-sundays-sunday-funday-at-b
- ar-22-rb-vibes-drinks-tickets-2004603622397
-URL:https://www.eventbrite.com/e/rb-sundays-sunday-funday-at-bar-22-rb-vibe
- s-drinks-tickets-2004603622397
-END:VEVENT
-BEGIN:VEVENT
-UID:0bcebb140eeeed47@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261129T160000
-DTEND;TZID=America/Chicago:20261129T210000
-SUMMARY:R&B Sunday’s
-LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
-DESCRIPTION:Chill out with smooth grooves and soulful vibes that’ll keep 
- your Sunday night lit.  Source: Eventbrite. Tickets/info: https://www.even
- tbrite.com/e/rb-sundays-tickets-2003156781858
-URL:https://www.eventbrite.com/e/rb-sundays-tickets-2003156781858
-END:VEVENT
-BEGIN:VEVENT
-UID:29307e3f02c07ccf@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
-DTSTART;TZID=America/Chicago:20261129T170000
-DTEND;TZID=America/Chicago:20261129T220000
-SUMMARY:THE BLACK & WHITE R&B DAY PARTY - SEAN MAC & JOE GLOBAL
-LOCATION:CHEMISTRY CHICAGO\, 5121 S HARPER AVE\, CHICAGO
-DESCRIPTION:THE BLACK & WHITE R&B DAY PARTY - SEAN MAC & JOE GLOBAL! THANKS
- GIVING WEEKEND1 FOR THE SAGITTARIUS! JOE GLOBAL OFFICIAL BIRTHDAY PARTY  S
- ource: Eventbrite. Tickets/info: https://www.eventbrite.com/e/the-black-wh
- ite-rb-day-party-sean-mac-joe-global-tickets-2005050595305
-URL:https://www.eventbrite.com/e/the-black-white-rb-day-party-sean-mac-joe-
- global-tickets-2005050595305
-END:VEVENT
-BEGIN:VEVENT
 UID:689ee4b694333f40@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261130T200000
 DTEND;TZID=America/Chicago:20261130T230000
 SUMMARY:Brent Faiyaz Live: I Spent The Night With Brent Faiyaz
@@ -827,8 +39,20 @@ URL:https://www.livenation.com/event/vv1A7ZkfwGkda-Klv/brent-faiyaz-live-i-
  spent-the-night-with-brent-faiyaz
 END:VEVENT
 BEGIN:VEVENT
+UID:4466874b30ecc9de@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261201T160000
+DTEND;TZID=America/Chicago:20261201T230000
+SUMMARY:R&B Sing a long
+LOCATION:YOURS CAFE & BISTRO\, 1115 South 5th Avenue\, Maywood
+DESCRIPTION:Sing your heart out and taco ’bout a Tuesday night you won’
+ t forget!  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/
+ rb-sing-a-long-tickets-2002921770934
+URL:https://www.eventbrite.com/e/rb-sing-a-long-tickets-2002921770934
+END:VEVENT
+BEGIN:VEVENT
 UID:d9721e1cb9025d8a@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261203T200000
 DTEND;TZID=America/Chicago:20261203T230000
 SUMMARY:6LACK: The 10 Years of 6LACK Tour
@@ -839,8 +63,35 @@ DESCRIPTION:R&B/hip hop concert with Eem Triplin.  Source: Choose Chicago.
 URL:https://www.choosechicago.com/event/6lack-the-10-years-of-6lack-tour/
 END:VEVENT
 BEGIN:VEVENT
+UID:29d037f256576328@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261203T203000
+DTEND;TZID=America/Chicago:20261204T000000
+SUMMARY:R&B Karaoke Experience featuring LIVE BAND
+LOCATION:Vibez Cocktail Lounge\, 11 N 5th Ave\, Maywood
+DESCRIPTION:Get ready to belt out your favorite R&B jams with a live band b
+ acking you up all night!  Source: Eventbrite. Tickets/info: https://www.ev
+ entbrite.com/e/rb-karaoke-experience-featuring-live-band-tickets-200420626
+ 5893
+URL:https://www.eventbrite.com/e/rb-karaoke-experience-featuring-live-band-
+ tickets-2004206265893
+END:VEVENT
+BEGIN:VEVENT
+UID:11999eab95906c5b@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261203T220000
+DTEND;TZID=America/Chicago:20261204T040000
+SUMMARY:Status Thursdays
+LOCATION:Icon Bar & Lounge\, 2247 North Lincoln Avenue\, Chicago
+DESCRIPTION:Chicago’s hottest Thursday night is here—where Latin heat m
+ eets hip-hop energy every single week. Join us at Icon Bar and Lounge  Sou
+ rce: Eventbrite. Tickets/info: https://www.eventbrite.com/e/status-thursda
+ ys-tickets-2003413706326
+URL:https://www.eventbrite.com/e/status-thursdays-tickets-2003413706326
+END:VEVENT
+BEGIN:VEVENT
 UID:06f0b9fb1be58f17@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261204T190000
 DTEND;TZID=America/Chicago:20261204T230000
 SUMMARY:HERSUITE HQ Presents: R&B Sing Along | Paint | Game Night
@@ -854,7 +105,7 @@ URL:https://www.eventbrite.com/e/hersuite-hq-presents-rb-sing-along-paint-g
 END:VEVENT
 BEGIN:VEVENT
 UID:1ce3b21d7aad5d2e@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261204T200000
 DTEND;TZID=America/Chicago:20261204T233000
 SUMMARY:Jay-Z Night at Visions 42
@@ -867,7 +118,7 @@ URL:https://www.eventbrite.com/e/jay-z-night-at-visions-42-tickets-20046337
 END:VEVENT
 BEGIN:VEVENT
 UID:a63eca38db88473e@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261204T210000
 DTEND;TZID=America/Chicago:20261205T020000
 SUMMARY:Hip-Hop vs R&B Happy Hour Ladies Night + Adult Game Night!
@@ -882,7 +133,7 @@ URL:https://www.eventbrite.com/e/hip-hop-vs-rb-happy-hour-ladies-night-adul
 END:VEVENT
 BEGIN:VEVENT
 UID:73dc1c85ded9f9f2@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261204T210000
 DTEND;TZID=America/Chicago:20261204T230000
 SUMMARY:Juke Vs Hip Hop (Chicago) Hubbard Inn
@@ -895,8 +146,22 @@ URL:https://www.eventbrite.com/e/juke-vs-hip-hop-chicago-hubbard-inn-ticket
  s-2005210832579
 END:VEVENT
 BEGIN:VEVENT
+UID:93b50ddebcfdf201@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261204T210000
+DTEND;TZID=America/Chicago:20261205T020000
+SUMMARY:Silent Party Chicago: Toxic R&B vs. Hood Anthems
+LOCATION:BASSLINE || 2239 - CHICAGO\, 2239 South Michigan Avenue\, Chicago
+DESCRIPTION:Silent Party Chicago at Bassline: two headphone channels\, Toxi
+ c R&B and Hood Anthems.  Source: Eventbrite. Tickets/info: https://www.eve
+ ntbrite.com/e/silent-party-chicago-toxic-rb-vs-hood-anthems-tickets-200207
+ 3247979
+URL:https://www.eventbrite.com/e/silent-party-chicago-toxic-rb-vs-hood-anth
+ ems-tickets-2002073247979
+END:VEVENT
+BEGIN:VEVENT
 UID:fb7b627b30c972de@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261204T220000
 DTEND;TZID=America/Chicago:20261205T020000
 SUMMARY:Keep It Y2K with Chaco Beats
@@ -908,8 +173,22 @@ URL:https://www.eventbrite.com/e/keep-it-y2k-with-chaco-beats-tickets-19896
  08637995
 END:VEVENT
 BEGIN:VEVENT
+UID:8acf3b5837bac2c1@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261204T220000
+DTEND;TZID=America/Chicago:20261205T020000
+SUMMARY:Keep It Y2K with Chaco Beats | Christmas Edition
+LOCATION:Replay Lakeview\, 3439 North Halsted Street\, Chicago
+DESCRIPTION:Have yourself a very Y2K Christmas!  We're bringing back the no
+ stalgia with a special holiday edition of Keep It Y2K at Replay Lakeview! 
+  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/keep-it-y2
+ k-with-chaco-beats-christmas-edition-tickets-1989608637995
+URL:https://www.eventbrite.com/e/keep-it-y2k-with-chaco-beats-christmas-edi
+ tion-tickets-1989608637995
+END:VEVENT
+BEGIN:VEVENT
 UID:96a03057c723bee9@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261204T220000
 DTEND;TZID=America/Chicago:20261205T020000
 SUMMARY:SILENT PARTY CHICAGO | Trap\, R&B\, Twerk (Every 1st Friday)
@@ -922,8 +201,21 @@ URL:https://www.eventbrite.com/e/silent-party-chicago-trap-rb-twerk-every-1
  st-friday-tickets-1984859506214
 END:VEVENT
 BEGIN:VEVENT
+UID:1cdd55ec00227915@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261204T230000
+DTEND;TZID=America/Chicago:20261205T040000
+SUMMARY:Afro Fusion Friday : Afrobeats\, Hiphop\, Dancehall\, Soca
+LOCATION:Le Nocturne Chicago\, 4810 North Broadway\, Chicago
+DESCRIPTION:The Most Diverse International Party In Chicago.  Source: Event
+ brite. Tickets/info: https://www.eventbrite.com/e/afro-fusion-friday-afrob
+ eats-hiphop-dancehall-soca-tickets-2003131322709
+URL:https://www.eventbrite.com/e/afro-fusion-friday-afrobeats-hiphop-danceh
+ all-soca-tickets-2003131322709
+END:VEVENT
+BEGIN:VEVENT
 UID:fbb084a00054082e@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261205T100000
 DTEND;TZID=America/Chicago:20261205T140000
 SUMMARY:10AM R&B: Breakfast\, Mimosas & Singalongs | Chicago Debut
@@ -938,7 +230,7 @@ URL:https://www.eventbrite.com/e/10am-rb-breakfast-mimosas-singalongs-chica
 END:VEVENT
 BEGIN:VEVENT
 UID:3b5eea53f754e7e6@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261205T140000
 DTEND;TZID=America/Chicago:20261205T200000
 SUMMARY:The Ultimate Sagittarius Bi-Level Day Party
@@ -952,7 +244,7 @@ URL:https://www.eventbrite.com/e/the-ultimate-sagittarius-bi-level-day-part
 END:VEVENT
 BEGIN:VEVENT
 UID:be7a445acd9c35a2@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261205T190000
 DTEND;TZID=America/Chicago:20261205T210000
 SUMMARY:“P.O.P” LISTENING PARTY
@@ -963,8 +255,35 @@ DESCRIPTION:———-—THE TASTE OF MUSIC ———-  Source: Eventbrite.
 URL:https://www.eventbrite.com/e/pop-listening-party-tickets-2002859277013
 END:VEVENT
 BEGIN:VEVENT
+UID:c839868d00d0d910@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261205T210000
+DTEND;TZID=America/Chicago:20261206T020000
+SUMMARY:MOOD SATURDAY'S
+LOCATION:etc.\, 404 South Wells Street\, Chicago
+DESCRIPTION:Late Nights. Right Mood.  Every Saturday at ETC. R&B vibes\, fe
+ atured artists\, handcrafted cocktails & high fashion. 9PM–2AM.  Source:
+  Eventbrite. Tickets/info: https://www.eventbrite.com/e/mood-saturdays-tic
+ kets-2004623482800
+URL:https://www.eventbrite.com/e/mood-saturdays-tickets-2004623482800
+END:VEVENT
+BEGIN:VEVENT
+UID:d8e1ab37ab870120@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261205T210000
+DTEND;TZID=America/Chicago:20261206T020000
+SUMMARY:Saturday Nights at Renaissance Patio R&B Party
+LOCATION:The Renaissance Bronzville\, 4641 South King Drive\, Chicago
+DESCRIPTION:Every Saturday Night\, Let's have fun with Chicago best DJ's an
+ d people.  The Patio party series will be lit with R&B and the music we lo
+ ve.  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/saturd
+ ay-nights-at-renaissance-patio-rb-party-tickets-1987094573360
+URL:https://www.eventbrite.com/e/saturday-nights-at-renaissance-patio-rb-pa
+ rty-tickets-1987094573360
+END:VEVENT
+BEGIN:VEVENT
 UID:8d76b5577a6c6971@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261205T220000
 DTEND;TZID=America/Chicago:20261206T020000
 SUMMARY:ALL THE FEELS: "COME COZY" (R&B • Breakup Anthems • Twerk Vibes
@@ -978,8 +297,35 @@ URL:https://www.eventbrite.com/e/all-the-feels-come-cozy-rb-breakup-anthems
  -twerk-vibes-tickets-2004612901150
 END:VEVENT
 BEGIN:VEVENT
+UID:03f3bf889210fdbc@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261205T220000
+DTEND;TZID=America/Chicago:20261206T030000
+SUMMARY:ALL THE FEELS: Chicago (R&B • Trap Soul • Slow Jams)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Chicago’s Saturday night vibe. R&B\, Trap Soul & Slow Jams al
+ l night at Bar 22. Good music\, good energy\, no skips. Perfect for large 
+ parties!  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/a
+ ll-the-feels-chicago-rb-trap-soul-slow-jams-tickets-2003491337523
+URL:https://www.eventbrite.com/e/all-the-feels-chicago-rb-trap-soul-slow-ja
+ ms-tickets-2003491337523
+END:VEVENT
+BEGIN:VEVENT
+UID:b6a6aa6ca3fcdee4@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261205T220000
+DTEND;TZID=America/Chicago:20261206T030000
+SUMMARY:HueNique Saturdays - Chicago's #1 Sold Out Hip Hop & R&B
+LOCATION:Hue Chicago\, 67 East Cermak Road\, Chicago
+DESCRIPTION:#1 Saturday Night Party with all the vibes\, Hip Hop \, R&B and
+  Afrobeats.  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/
+ e/huenique-saturdays-chicagos-1-sold-out-hip-hop-rb-tickets-2004788764161
+URL:https://www.eventbrite.com/e/huenique-saturdays-chicagos-1-sold-out-hip
+ -hop-rb-tickets-2004788764161
+END:VEVENT
+BEGIN:VEVENT
 UID:d16409f8037e87da@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261205T220000
 DTEND;TZID=America/Chicago:20261206T030000
 SUMMARY:SATURDAYZ @ MASADA: Afrobeats\, Amapiano\, Dancehall\, R&B
@@ -991,8 +337,63 @@ URL:https://www.eventbrite.com/e/saturdayz-masada-afrobeats-amapiano-danceh
  all-rb-tickets-2003750440507
 END:VEVENT
 BEGIN:VEVENT
+UID:91a1abf3a9ccc552@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261205T220000
+DTEND;TZID=America/Chicago:20261206T020000
+SUMMARY:✨ R&B Saturdays: A Night of Soul & Vibes ✨
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Experience smooth R&B\, great vibes\, and unforgettable energy 
+ this Saturday night music\, mingling\, and memories await. Drink & Food Sp
+ ecials!  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/rb
+ -saturdays-a-night-of-soul-vibes-tickets-1979956738905
+URL:https://www.eventbrite.com/e/rb-saturdays-a-night-of-soul-vibes-tickets
+ -1979956738905
+END:VEVENT
+BEGIN:VEVENT
+UID:c7a77962ffcde6cf@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261205T230000
+DTEND;TZID=America/Chicago:20261206T050000
+SUMMARY:Afro Fusion Saturday : Afrobeats\, Hiphop\, Dancehall\, Soca
+LOCATION:Le Nocturne Chicago\, 4810 North Broadway\, Chicago
+DESCRIPTION:The Most Diverse International Party In Chicago  Source: Eventb
+ rite. Tickets/info: https://www.eventbrite.com/e/afro-fusion-saturday-afro
+ beats-hiphop-dancehall-soca-tickets-2003131333742
+URL:https://www.eventbrite.com/e/afro-fusion-saturday-afrobeats-hiphop-danc
+ ehall-soca-tickets-2003131333742
+END:VEVENT
+BEGIN:VEVENT
+UID:a647c52d9955cf22@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261206T120000
+DTEND;TZID=America/Chicago:20261206T180000
+SUMMARY:Sip\, Sing & Brunch | R&B Sing-Along Day Party
+LOCATION:3420 W Roosevelt Rd\, 3420 West Roosevelt Road\, Chicago
+DESCRIPTION:Join us for an unforgettable Sunday of buffet-style brunch\, R&
+ B sing-alongs\, complimentary open bar\, and day party vibes at Visions Ca
+ fé!  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/sip-s
+ ing-brunch-rb-sing-along-day-party-tickets-2003934441860
+URL:https://www.eventbrite.com/e/sip-sing-brunch-rb-sing-along-day-party-ti
+ ckets-2003934441860
+END:VEVENT
+BEGIN:VEVENT
+UID:a581826c6f19df8e@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261206T160000
+DTEND;TZID=America/Chicago:20261206T180000
+SUMMARY:90'S R&B Sing-Along +Plus Candle Making!
+LOCATION:3414 W Foster Ave\, 3414 West Foster Avenue\, Chicago
+DESCRIPTION:Groove to your favorite 90's R&B jams while getting crafty with
+  candle making!  Perfect for a girls' night out or a unique date night!  S
+ ource: Eventbrite. Tickets/info: https://www.eventbrite.com/e/90s-rb-sing-
+ along-plus-candle-making-tickets-1981387195439
+URL:https://www.eventbrite.com/e/90s-rb-sing-along-plus-candle-making-ticke
+ ts-1981387195439
+END:VEVENT
+BEGIN:VEVENT
 UID:2df0d68218426f54@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261210T193000
 DTEND;TZID=America/Chicago:20261210T223000
 SUMMARY:Syd: Beard Tour
@@ -1004,7 +405,7 @@ URL:https://app.discotech.me/events/38279913-syd-beard-tour-at-ramova-theat
 END:VEVENT
 BEGIN:VEVENT
 UID:25d7a686410420c6@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261210T210000
 DTEND;TZID=America/Chicago:20261211T010000
 SUMMARY:Almighty en Chicago
@@ -1016,8 +417,22 @@ URL:https://ticketon.com/en/events/almighty-en-chicago-chicago-il-2026-12-1
  0-zpamkkz2iy63
 END:VEVENT
 BEGIN:VEVENT
+UID:24e497dcc613698c@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261211T183000
+DTEND;TZID=America/Chicago:20261211T220000
+SUMMARY:Soulful Holiday Lights Trolley  Celebrating  Motown\, R& B & House
+LOCATION:230 W North Ave\, 230 West North Avenue\, Chicago
+DESCRIPTION:WE ARE BACK BY POPULAR DEMAND ! ARE YOU READY TO SING SOME MOTO
+ WN\, R&B\, AND DANCE TO SOME  HOUSE ON A MOVING PARTY TROLLEY  Source: Eve
+ ntbrite. Tickets/info: https://www.eventbrite.com/e/soulful-holiday-lights
+ -trolley-celebrating-motown-r-b-house-tickets-1997931131798
+URL:https://www.eventbrite.com/e/soulful-holiday-lights-trolley-celebrating
+ -motown-r-b-house-tickets-1997931131798
+END:VEVENT
+BEGIN:VEVENT
 UID:5b239fcf9270c948@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261211T210000
 DTEND;TZID=America/Chicago:20261212T020000
 SUMMARY:Hip-Hop vs R&B Happy Hour Ladies Night + Adult Game Night!
@@ -1031,8 +446,22 @@ URL:https://www.eventbrite.com/e/hip-hop-vs-rb-happy-hour-ladies-night-adul
  t-game-night-tickets-1978937137249
 END:VEVENT
 BEGIN:VEVENT
+UID:4b0be5f1c9f97dcb@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261211T220000
+DTEND;TZID=America/Chicago:20261212T020000
+SUMMARY:XOXO: (R&B\, Twerk\, Slow Jamz)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:CHICAGO! Your Friday night R&B fix! Good drinks\, sexy vibes\, 
+ twerk anthems & slow jamz. Every 2nd & 4th Friday at Bar 22!  Source: Even
+ tbrite. Tickets/info: https://www.eventbrite.com/e/xoxo-rb-twerk-slow-jamz
+ -tickets-2004805937527
+URL:https://www.eventbrite.com/e/xoxo-rb-twerk-slow-jamz-tickets-2004805937
+ 527
+END:VEVENT
+BEGIN:VEVENT
 UID:921ae4c5ac78329d@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261212T184500
 DTEND;TZID=America/Chicago:20261212T230000
 SUMMARY:RNB Red Attire Indoor Yacht Party + Fireworks (3 Levels) Chicago
@@ -1040,15 +469,30 @@ LOCATION:Burnham Harbor S Dock - Anita Dee 2 - Temporary Docking Area\, 155
  9 S Lakeshore drive\, Chicago
 DESCRIPTION:Grab your Crew & Head to the yacht for the hottest party in the
   city on a three level indoor/outdoor yacht! FT: Special Guest DJ Nehpets 
- From $44.52.  Source: Eventbrite. Tickets/info: https://www.eventbrite.com
+ From $40.00.  Source: Eventbrite. Tickets/info: https://www.eventbrite.com
  /e/rnb-red-attire-indoor-yacht-party-fireworks-3-levels-chicago-tickets-19
  99389797707
 URL:https://www.eventbrite.com/e/rnb-red-attire-indoor-yacht-party-firework
  s-3-levels-chicago-tickets-1999389797707
 END:VEVENT
 BEGIN:VEVENT
+UID:d9817e8daa638edf@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261212T220000
+DTEND;TZID=America/Chicago:20261213T020000
+SUMMARY:ALL THE FEELS: LOVE\, LIES & LATE NIGHTS (R&B • Heartbreak • To
+ xic Hits)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Chicago's ultimate R&B silent party. Love songs\, heartbreak an
+ thems\, toxic classics\, and late-night vibes.  Source: Eventbrite. Ticket
+ s/info: https://www.eventbrite.com/e/all-the-feels-love-lies-late-nights-r
+ b-heartbreak-toxic-hits-tickets-2005429549768
+URL:https://www.eventbrite.com/e/all-the-feels-love-lies-late-nights-rb-hea
+ rtbreak-toxic-hits-tickets-2005429549768
+END:VEVENT
+BEGIN:VEVENT
 UID:06d0b269a48c2fa5@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261218T200000
 DTEND;TZID=America/Chicago:20261219T010000
 SUMMARY:ACHEPE
@@ -1059,7 +503,7 @@ URL:https://www.eventbrite.com/e/achepe-tickets-2004855226953
 END:VEVENT
 BEGIN:VEVENT
 UID:fbdbc56254b754db@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261218T200000
 DTEND;TZID=America/Chicago:20261218T230000
 SUMMARY:Meek Mill: Dream Chasers Nights
@@ -1071,8 +515,22 @@ URL:https://app.discotech.me/events/38305854-meek-mill-dream-chasers-nights
  -at-aragon-ballroom
 END:VEVENT
 BEGIN:VEVENT
+UID:c7d7cddda8ff8f20@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261218T220000
+DTEND;TZID=America/Chicago:20261219T020000
+SUMMARY:SILENT PARTY CHICAGO "The Girls Got Next" (Hip-Hop\, R&B & Twerk)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:The girls run the playlist. Grab your crew for women-led hip-ho
+ p\, R&B and twerk across three headphone channels at Bar 22.  Source: Even
+ tbrite. Tickets/info: https://www.eventbrite.com/e/silent-party-chicago-th
+ e-girls-got-next-hip-hop-rb-twerk-tickets-2005582912480
+URL:https://www.eventbrite.com/e/silent-party-chicago-the-girls-got-next-hi
+ p-hop-rb-twerk-tickets-2005582912480
+END:VEVENT
+BEGIN:VEVENT
 UID:cfa5a6b7ff66bb44@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261219T200000
 DTEND;TZID=America/Chicago:20261219T230000
 SUMMARY:Pivot Gang x Saba: John Walt Day + 10 Years of Bucket List
@@ -1082,8 +540,36 @@ DESCRIPTION:Chicago rapper Saba and Pivot Gang.  Source: Concerts50. Ticket
 URL:https://concerts50.com/show/saba-in-chicago-tickets-dec-19-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:0aed0e62fb02b375@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261219T210000
+DTEND;TZID=America/Chicago:20261220T020000
+SUMMARY:Afrotón x The Whine Down : Global Rhythm
+LOCATION:Simone's\, 960 West 18th Street\, Chicago
+DESCRIPTION:One Night. Two Worlds. Infinite Vibes. From Dancehall\, Hip-Hop
+  & Juke to Reggaeton\, Afrobeats \, & Amapiano #  Source: Eventbrite. Tick
+ ets/info: https://www.eventbrite.com/e/afroton-x-the-whine-down-global-rhy
+ thm-tickets-2005300190852
+URL:https://www.eventbrite.com/e/afroton-x-the-whine-down-global-rhythm-tic
+ kets-2005300190852
+END:VEVENT
+BEGIN:VEVENT
+UID:7e1aabb25226dc3b@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261219T220000
+DTEND;TZID=America/Chicago:20261220T020000
+SUMMARY:ALL THE FEELS: 90s KIND OF LOVE (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Chicago’s R&B silent party at Bar 22. Pull up for ’90s slow
+  jams\, throwback favorites\, and the songs you still know word for word. 
+  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/all-the-fe
+ els-90s-kind-of-love-rb-slow-jams-throwbacks-tickets-2005551570736
+URL:https://www.eventbrite.com/e/all-the-feels-90s-kind-of-love-rb-slow-jam
+ s-throwbacks-tickets-2005551570736
+END:VEVENT
+BEGIN:VEVENT
 UID:0c5c833c78f39f3a@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261220T170000
 DTEND;TZID=America/Chicago:20261220T200000
 SUMMARY:Baby Smoove Live!
@@ -1094,7 +580,7 @@ URL:https://www.livenation.com/event/vv178Z_3Gkluum-U/baby-smoove-live
 END:VEVENT
 BEGIN:VEVENT
 UID:89cdedd22f0c7e66@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261220T200000
 DTEND;TZID=America/Chicago:20261221T010000
 SUMMARY:JUKE PARTY CHICAGO: THE ENCORE — BACK BY POPULAR DEMAND
@@ -1107,8 +593,23 @@ URL:https://www.eventbrite.com/e/juke-party-chicago-the-encore-back-by-popu
  lar-demand-tickets-2003446899608
 END:VEVENT
 BEGIN:VEVENT
+UID:4a0a4e17c2c1b543@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261225T220000
+DTEND;TZID=America/Chicago:20261226T020000
+SUMMARY:SILENT PARTY CHICAGO | R&B\, Hip-Hop & Twerk Every Last Friday
+LOCATION:the bar 10 DOORS\, 1251 West Taylor Street\, Chicago
+DESCRIPTION:Chicago’s sexiest Silent Party  R&B\, Hip-Hop\, Dance & Twerk
+  — every last Friday at Bar 10 Doors. RSVP NOW! Table reservations are a
+ vailable.  Source: Eventbrite. Tickets/info: https://www.eventbrite.com/e/
+ silent-party-chicago-rb-hip-hop-twerk-every-last-friday-tickets-1995858707
+ 120
+URL:https://www.eventbrite.com/e/silent-party-chicago-rb-hip-hop-twerk-ever
+ y-last-friday-tickets-1995858707120
+END:VEVENT
+BEGIN:VEVENT
 UID:7cdea99f5c767f40@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261226T210000
 DTEND;TZID=America/Chicago:20261227T030000
 SUMMARY:Poetic JustUs
@@ -1120,8 +621,23 @@ DESCRIPTION:Not the traditional R&B songs you hear often. We are playing th
 URL:https://www.eventbrite.com/e/poetic-justus-tickets-2004374519143
 END:VEVENT
 BEGIN:VEVENT
+UID:1d08ce48698f5dc1@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20261226T220000
+DTEND;TZID=America/Chicago:20261227T020000
+SUMMARY:ALL THE FEELS: AFTER THE MISTLETOE (R&B • Slow Jams • Throwback
+ s)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:AFTER THE MISTLETOE at Bar 22. Pull up for R&B\, slow jams\, th
+ rowbacks and a night of singing with your crew.  Source: Eventbrite. Ticke
+ ts/info: https://www.eventbrite.com/e/all-the-feels-after-the-mistletoe-rb
+ -slow-jams-throwbacks-tickets-2005551735228
+URL:https://www.eventbrite.com/e/all-the-feels-after-the-mistletoe-rb-slow-
+ jams-throwbacks-tickets-2005551735228
+END:VEVENT
+BEGIN:VEVENT
 UID:d958a67bbcd62128@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261231T200000
 DTEND;TZID=America/Chicago:20270101T010000
 SUMMARY:R&B ONLY Live: New Year's Eve
@@ -1132,7 +648,7 @@ URL:https://chicago.rnbonly.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:1769dd3a95defd41@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20261231T220000
 DTEND;TZID=America/Chicago:20270101T040000
 SUMMARY:AFRO FUSION 2027 NYE PARTY
@@ -1144,8 +660,37 @@ URL:https://www.eventbrite.com/e/afro-fusion-2027-nye-party-tickets-2003175
  537958
 END:VEVENT
 BEGIN:VEVENT
+UID:8de43d2bb968b631@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270101T220000
+DTEND;TZID=America/Chicago:20270102T020000
+SUMMARY:SILENT PARTY CHICAGO "New Year\, Same Bass" (Trap\, R&B & Twerk)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Grab your crew for New Year\, Same Bass at Bar 22. Switch betwe
+ en three headphone channels for Trap\, R&B & Twerk.  Source: Eventbrite. T
+ ickets/info: https://www.eventbrite.com/e/silent-party-chicago-new-year-sa
+ me-bass-trap-rb-twerk-tickets-2005582995729
+URL:https://www.eventbrite.com/e/silent-party-chicago-new-year-same-bass-tr
+ ap-rb-twerk-tickets-2005582995729
+END:VEVENT
+BEGIN:VEVENT
+UID:93796593ae185c81@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270102T220000
+DTEND;TZID=America/Chicago:20270103T020000
+SUMMARY:ALL THE FEELS: NEW YEAR SAME FEELS (R&B • Slow Jams • Throwback
+ s)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:NEW YEAR SAME FEELS at Bar 22. Pull up for R&B\, slow jams\, th
+ rowbacks and a night of singing with your crew.  Source: Eventbrite. Ticke
+ ts/info: https://www.eventbrite.com/e/all-the-feels-new-year-same-feels-rb
+ -slow-jams-throwbacks-tickets-2005551867624
+URL:https://www.eventbrite.com/e/all-the-feels-new-year-same-feels-rb-slow-
+ jams-throwbacks-tickets-2005551867624
+END:VEVENT
+BEGIN:VEVENT
 UID:d916b5611868fa13@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270103T200000
 DTEND;TZID=America/Chicago:20270103T233000
 SUMMARY:BANKROLL TFOES ALBUM RELEASE/ 28TH BDAY BASH
@@ -1159,7 +704,7 @@ URL:https://www.eventbrite.com/e/bankroll-tfoes-album-release-28th-bday-bas
 END:VEVENT
 BEGIN:VEVENT
 UID:a4b4a23525710468@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270107T193000
 DTEND;TZID=America/Chicago:20270107T220000
 SUMMARY:Elle Varner Live
@@ -1170,7 +715,7 @@ URL:https://tickets.citywinery.com/event/elle-varner-sq8zrb
 END:VEVENT
 BEGIN:VEVENT
 UID:7f8d47a8d6bc9d06@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270108T180000
 DTEND;TZID=America/Chicago:20270108T210000
 SUMMARY:Double G Blessed & Prosperous Openmic feature
@@ -1183,8 +728,35 @@ URL:https://www.eventbrite.com/e/double-g-blessed-prosperous-openmic-featur
  e-tickets-2003403641221
 END:VEVENT
 BEGIN:VEVENT
+UID:37db74673e324beb@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270109T220000
+DTEND;TZID=America/Chicago:20270110T020000
+SUMMARY:ALL THE FEELS: LATE NIGHT CONFESSIONS (R&B • Slow Jams • Throwb
+ acks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:LATE NIGHT CONFESSIONS at Bar 22. Pull up for R&B\, slow jams\,
+  throwbacks and a night of singing with your crew.  Source: Eventbrite. Ti
+ ckets/info: https://www.eventbrite.com/e/all-the-feels-late-night-confessi
+ ons-rb-slow-jams-throwbacks-tickets-2005551890693
+URL:https://www.eventbrite.com/e/all-the-feels-late-night-confessions-rb-sl
+ ow-jams-throwbacks-tickets-2005551890693
+END:VEVENT
+BEGIN:VEVENT
+UID:adba651b82ba431c@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270110T160000
+DTEND;TZID=America/Chicago:20270110T210000
+SUMMARY:R&B Sunday’s
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Kick back and vibe with smooth grooves and soulful beats all da
+ y long at the ultimate chill session.  Source: Eventbrite. Tickets/info: h
+ ttps://www.eventbrite.com/e/rb-sundays-tickets-2005046231252
+URL:https://www.eventbrite.com/e/rb-sundays-tickets-2005046231252
+END:VEVENT
+BEGIN:VEVENT
 UID:9e0ad35afdbabf3b@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270115T200000
 DTEND;TZID=America/Chicago:20270115T230000
 SUMMARY:The Roots
@@ -1194,8 +766,36 @@ DESCRIPTION:Hip hop concert.  Source: Ticketmaster/Live Nation. Tickets/inf
 URL:https://www.livenation.com/event/vv1kvZvPodGA5phKX/the-roots
 END:VEVENT
 BEGIN:VEVENT
+UID:aa0f268e166f07e5@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270116T220000
+DTEND;TZID=America/Chicago:20270117T020000
+SUMMARY:ALL THE FEELS: R&B REWIND (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:R&B REWIND at Bar 22. Pull up for R&B\, slow jams\, throwbacks 
+ and a night of singing with your crew.  Source: Eventbrite. Tickets/info: 
+ https://www.eventbrite.com/e/all-the-feels-rb-rewind-rb-slow-jams-throwbac
+ ks-tickets-2005551946861
+URL:https://www.eventbrite.com/e/all-the-feels-rb-rewind-rb-slow-jams-throw
+ backs-tickets-2005551946861
+END:VEVENT
+BEGIN:VEVENT
+UID:ef1826b43beb9f70@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270123T220000
+DTEND;TZID=America/Chicago:20270124T020000
+SUMMARY:ALL THE FEELS: SLOW JAM THERAPY (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:SLOW JAM THERAPY at Bar 22. Pull up for R&B\, slow jams\, throw
+ backs and a night of singing with your crew.  Source: Eventbrite. Tickets/
+ info: https://www.eventbrite.com/e/all-the-feels-slow-jam-therapy-rb-slow-
+ jams-throwbacks-tickets-2005551963912
+URL:https://www.eventbrite.com/e/all-the-feels-slow-jam-therapy-rb-slow-jam
+ s-throwbacks-tickets-2005551963912
+END:VEVENT
+BEGIN:VEVENT
 UID:b78967d7b849494c@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270130T160000
 DTEND;TZID=America/Chicago:20270130T200000
 SUMMARY:Mental Health Meets Hip-Hop at the Harold Washington Cultural Cente
@@ -1211,8 +811,81 @@ URL:https://www.eventbrite.com/e/mental-health-meets-hip-hop-at-the-harold-
  washington-cultural-center-tickets-2004435730227
 END:VEVENT
 BEGIN:VEVENT
+UID:36211639bbe62694@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270130T220000
+DTEND;TZID=America/Chicago:20270131T020000
+SUMMARY:ALL THE FEELS: SITUATIONSHIP SATURDAY (R&B • Slow Jams • Throwb
+ acks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:SITUATIONSHIP SATURDAY at Bar 22. Pull up for R&B\, slow jams\,
+  throwbacks and a night of singing with your crew.  Source: Eventbrite. Ti
+ ckets/info: https://www.eventbrite.com/e/all-the-feels-situationship-satur
+ day-rb-slow-jams-throwbacks-tickets-2005551977954
+URL:https://www.eventbrite.com/e/all-the-feels-situationship-saturday-rb-sl
+ ow-jams-throwbacks-tickets-2005551977954
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce30eb8dc65176d@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270205T220000
+DTEND;TZID=America/Chicago:20270206T020000
+SUMMARY:SILENT PARTY CHICAGO "Crash Out Karaoke" (R&B\, Trap Soul & Slow Ja
+ ms)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Crash Out Karaoke at Bar 22. Grab your crew and switch between 
+ three headphone channels for R&B\, Trap Soul & Slow Jams.  Source: Eventbr
+ ite. Tickets/info: https://www.eventbrite.com/e/silent-party-chicago-crash
+ -out-karaoke-rb-trap-soul-slow-jams-tickets-2005583054906
+URL:https://www.eventbrite.com/e/silent-party-chicago-crash-out-karaoke-rb-
+ trap-soul-slow-jams-tickets-2005583054906
+END:VEVENT
+BEGIN:VEVENT
+UID:c1710e3cefdf8dda@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270206T220000
+DTEND;TZID=America/Chicago:20270207T020000
+SUMMARY:ALL THE FEELS: HEARTBREAK HOTEL (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:HEARTBREAK HOTEL at Bar 22. Pull up for R&B\, slow jams\, throw
+ backs and a night of singing with your crew.  Source: Eventbrite. Tickets/
+ info: https://www.eventbrite.com/e/all-the-feels-heartbreak-hotel-rb-slow-
+ jams-throwbacks-tickets-2005551990993
+URL:https://www.eventbrite.com/e/all-the-feels-heartbreak-hotel-rb-slow-jam
+ s-throwbacks-tickets-2005551990993
+END:VEVENT
+BEGIN:VEVENT
+UID:12d826a7d0db6f6c@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270213T220000
+DTEND;TZID=America/Chicago:20270214T020000
+SUMMARY:ALL THE FEELS: LOVERS & FRIENDS (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:LOVERS & FRIENDS at Bar 22. Pull up for R&B\, slow jams\, throw
+ backs and a night of singing with your crew.  Source: Eventbrite. Tickets/
+ info: https://www.eventbrite.com/e/all-the-feels-lovers-friends-rb-slow-ja
+ ms-throwbacks-tickets-2005552011053
+URL:https://www.eventbrite.com/e/all-the-feels-lovers-friends-rb-slow-jams-
+ throwbacks-tickets-2005552011053
+END:VEVENT
+BEGIN:VEVENT
+UID:48fa17dc2b98958c@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270219T220000
+DTEND;TZID=America/Chicago:20270220T020000
+SUMMARY:SILENT PARTY CHICAGO "Black Music\, No Skips" (Soul\, Hip-Hop & Clu
+ b)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Black Music\, No Skips at Bar 22. Grab your crew and switch bet
+ ween three headphone channels for Soul\, Hip-Hop & Club.  Source: Eventbri
+ te. Tickets/info: https://www.eventbrite.com/e/silent-party-chicago-black-
+ music-no-skips-soul-hip-hop-club-tickets-2005583058918
+URL:https://www.eventbrite.com/e/silent-party-chicago-black-music-no-skips-
+ soul-hip-hop-club-tickets-2005583058918
+END:VEVENT
+BEGIN:VEVENT
 UID:b11f05b5dc3e8284@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270220T150000
 DTEND;TZID=America/Chicago:20270220T190000
 SUMMARY:VERSUS VOL. 5: JAM MASTERS w/ DJ FLEG
@@ -1225,8 +898,22 @@ URL:https://www.eventbrite.com/e/versus-vol-5-jam-masters-w-dj-fleg-tickets
  -2004870181683
 END:VEVENT
 BEGIN:VEVENT
+UID:14d1febc09329c25@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270220T220000
+DTEND;TZID=America/Chicago:20270221T020000
+SUMMARY:ALL THE FEELS: PRETTY & TOXIC (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:PRETTY & TOXIC at Bar 22. Pull up for R&B\, slow jams\, throwba
+ cks and a night of singing with your crew.  Source: Eventbrite. Tickets/in
+ fo: https://www.eventbrite.com/e/all-the-feels-pretty-toxic-rb-slow-jams-t
+ hrowbacks-tickets-2005552017071
+URL:https://www.eventbrite.com/e/all-the-feels-pretty-toxic-rb-slow-jams-th
+ rowbacks-tickets-2005552017071
+END:VEVENT
+BEGIN:VEVENT
 UID:b7697a8a4cc8411c@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270227T200000
 DTEND;TZID=America/Chicago:20270227T230000
 SUMMARY:8Ball & MJG and Bun B with the Renaissance Orchestra
@@ -1236,8 +923,94 @@ DESCRIPTION:Southern hip hop legends with orchestra.  Source: Arie Crown Th
 URL:https://www.ariecrown.com/events/detail/8ball
 END:VEVENT
 BEGIN:VEVENT
+UID:fa00ccf6a0e96c97@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270227T220000
+DTEND;TZID=America/Chicago:20270228T020000
+SUMMARY:ALL THE FEELS: LOVE SONGS & LIES (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:LOVE SONGS & LIES at Bar 22. Pull up for R&B\, slow jams\, thro
+ wbacks and a night of singing with your crew.  Source: Eventbrite. Tickets
+ /info: https://www.eventbrite.com/e/all-the-feels-love-songs-lies-rb-slow-
+ jams-throwbacks-tickets-2005552029107
+URL:https://www.eventbrite.com/e/all-the-feels-love-songs-lies-rb-slow-jams
+ -throwbacks-tickets-2005552029107
+END:VEVENT
+BEGIN:VEVENT
+UID:8e108545eb7c3cfd@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270305T220000
+DTEND;TZID=America/Chicago:20270306T020000
+SUMMARY:SILENT PARTY CHICAGO "The Group Chat Outside" (Rap\, Jersey Club & 
+ Twerk)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:The Group Chat Outside at Bar 22. Grab your crew and switch bet
+ ween three headphone channels for Rap\, Jersey Club & Twerk.  Source: Even
+ tbrite. Tickets/info: https://www.eventbrite.com/e/silent-party-chicago-th
+ e-group-chat-outside-rap-jersey-club-twerk-tickets-2005583065939
+URL:https://www.eventbrite.com/e/silent-party-chicago-the-group-chat-outsid
+ e-rap-jersey-club-twerk-tickets-2005583065939
+END:VEVENT
+BEGIN:VEVENT
+UID:40354dab10cb3407@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270306T220000
+DTEND;TZID=America/Chicago:20270307T020000
+SUMMARY:ALL THE FEELS: R&B AFTER DARK (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:R&B AFTER DARK at Bar 22. Pull up for R&B\, slow jams\, throwba
+ cks and a night of singing with your crew.  Source: Eventbrite. Tickets/in
+ fo: https://www.eventbrite.com/e/all-the-feels-rb-after-dark-rb-slow-jams-
+ throwbacks-tickets-2005552036128
+URL:https://www.eventbrite.com/e/all-the-feels-rb-after-dark-rb-slow-jams-t
+ hrowbacks-tickets-2005552036128
+END:VEVENT
+BEGIN:VEVENT
+UID:848725142bf0a683@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270313T220000
+DTEND;TZID=America/Chicago:20270314T030000
+SUMMARY:ALL THE FEELS: TEXT ME BACK (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:TEXT ME BACK at Bar 22. Pull up for R&B\, slow jams\, throwback
+ s and a night of singing with your crew.  Source: Eventbrite. Tickets/info
+ : https://www.eventbrite.com/e/all-the-feels-text-me-back-rb-slow-jams-thr
+ owbacks-tickets-2005552060200
+URL:https://www.eventbrite.com/e/all-the-feels-text-me-back-rb-slow-jams-th
+ rowbacks-tickets-2005552060200
+END:VEVENT
+BEGIN:VEVENT
+UID:639a38eaf6a85c04@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270319T220000
+DTEND;TZID=America/Chicago:20270320T020000
+SUMMARY:SILENT PARTY CHICAGO "Back When Ringtones Hit" (2000s Rap\, Snap & 
+ R&B)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Back When Ringtones Hit at Bar 22. Grab your crew and switch be
+ tween three headphone channels for 2000s Rap\, Snap & R&B.  Source: Eventb
+ rite. Tickets/info: https://www.eventbrite.com/e/silent-party-chicago-back
+ -when-ringtones-hit-2000s-rap-snap-rb-tickets-2005583092017
+URL:https://www.eventbrite.com/e/silent-party-chicago-back-when-ringtones-h
+ it-2000s-rap-snap-rb-tickets-2005583092017
+END:VEVENT
+BEGIN:VEVENT
+UID:2056784d4bd2d4b5@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270320T220000
+DTEND;TZID=America/Chicago:20270321T020000
+SUMMARY:ALL THE FEELS: NO SKIPS (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:NO SKIPS at Bar 22. Pull up for R&B\, slow jams\, throwbacks an
+ d a night of singing with your crew.  Source: Eventbrite. Tickets/info: ht
+ tps://www.eventbrite.com/e/all-the-feels-no-skips-rb-slow-jams-throwbacks-
+ tickets-2005552072236
+URL:https://www.eventbrite.com/e/all-the-feels-no-skips-rb-slow-jams-throwb
+ acks-tickets-2005552072236
+END:VEVENT
+BEGIN:VEVENT
 UID:6211933ce683b56d@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270321T193000
 DTEND;TZID=America/Chicago:20270321T230000
 SUMMARY:Jhené Aiko Presents Ark to Agartha with Swae Lee and Karri
@@ -1250,7 +1023,7 @@ URL:https://wgci.iheart.com/calendar/content/2027-03-21-jhene-aiko-presents
 END:VEVENT
 BEGIN:VEVENT
 UID:607f2f31310cc150@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270327T190000
 DTEND;TZID=America/Chicago:20270327T223000
 SUMMARY:Lucky Daye: The ALOUD! Tour
@@ -1261,8 +1034,109 @@ URL:https://app.discotech.me/events/38301051-lucky-daye-the-aloud-tour-at-t
  he-salt-shed
 END:VEVENT
 BEGIN:VEVENT
+UID:4a4466de42cb84b1@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270327T220000
+DTEND;TZID=America/Chicago:20270328T020000
+SUMMARY:ALL THE FEELS: THE SINGALONG (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:THE SINGALONG at Bar 22. Pull up for R&B\, slow jams\, throwbac
+ ks and a night of singing with your crew.  Source: Eventbrite. Tickets/inf
+ o: https://www.eventbrite.com/e/all-the-feels-the-singalong-rb-slow-jams-t
+ hrowbacks-tickets-2005552113359
+URL:https://www.eventbrite.com/e/all-the-feels-the-singalong-rb-slow-jams-t
+ hrowbacks-tickets-2005552113359
+END:VEVENT
+BEGIN:VEVENT
+UID:52554ab34d1d2f8c@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270402T220000
+DTEND;TZID=America/Chicago:20270403T020000
+SUMMARY:SILENT PARTY CHICAGO "Who Had the Better Era?" (Hip-Hop\, R&B & Thr
+ owbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Who Had the Better Era? at Bar 22. Grab your crew and switch be
+ tween three headphone channels for Hip-Hop\, R&B & Throwbacks.  Source: Ev
+ entbrite. Tickets/info: https://www.eventbrite.com/e/silent-party-chicago-
+ who-had-the-better-era-hip-hop-rb-throwbacks-tickets-2005583100041
+URL:https://www.eventbrite.com/e/silent-party-chicago-who-had-the-better-er
+ a-hip-hop-rb-throwbacks-tickets-2005583100041
+END:VEVENT
+BEGIN:VEVENT
+UID:a748dde5daf54d99@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270403T220000
+DTEND;TZID=America/Chicago:20270404T020000
+SUMMARY:ALL THE FEELS: SPRING FLING (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:SPRING FLING at Bar 22. Pull up for R&B\, slow jams\, throwback
+ s and a night of singing with your crew.  Source: Eventbrite. Tickets/info
+ : https://www.eventbrite.com/e/all-the-feels-spring-fling-rb-slow-jams-thr
+ owbacks-tickets-2005552127401
+URL:https://www.eventbrite.com/e/all-the-feels-spring-fling-rb-slow-jams-th
+ rowbacks-tickets-2005552127401
+END:VEVENT
+BEGIN:VEVENT
+UID:3b940ded081c4571@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270410T220000
+DTEND;TZID=America/Chicago:20270411T020000
+SUMMARY:ALL THE FEELS: IN MY FEELINGS (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:IN MY FEELINGS at Bar 22. Pull up for R&B\, slow jams\, throwba
+ cks and a night of singing with your crew.  Source: Eventbrite. Tickets/in
+ fo: https://www.eventbrite.com/e/all-the-feels-in-my-feelings-rb-slow-jams
+ -throwbacks-tickets-2005552147461
+URL:https://www.eventbrite.com/e/all-the-feels-in-my-feelings-rb-slow-jams-
+ throwbacks-tickets-2005552147461
+END:VEVENT
+BEGIN:VEVENT
+UID:a8d7f49a874504a2@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270417T220000
+DTEND;TZID=America/Chicago:20270418T020000
+SUMMARY:ALL THE FEELS: 90s VS 2000s (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:90s VS 2000s at Bar 22. Pull up for R&B\, slow jams\, throwback
+ s and a night of singing with your crew.  Source: Eventbrite. Tickets/info
+ : https://www.eventbrite.com/e/all-the-feels-90s-vs-2000s-rb-slow-jams-thr
+ owbacks-tickets-2005552156488
+URL:https://www.eventbrite.com/e/all-the-feels-90s-vs-2000s-rb-slow-jams-th
+ rowbacks-tickets-2005552156488
+END:VEVENT
+BEGIN:VEVENT
+UID:c3112d689cf5c41f@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270424T220000
+DTEND;TZID=America/Chicago:20270425T020000
+SUMMARY:ALL THE FEELS: THE R&B COOKOUT (R&B • Slow Jams • Throwbacks)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:THE R&B COOKOUT at Bar 22. Pull up for R&B\, slow jams\, throwb
+ acks and a night of singing with your crew.  Source: Eventbrite. Tickets/i
+ nfo: https://www.eventbrite.com/e/all-the-feels-the-rb-cookout-rb-slow-jam
+ s-throwbacks-tickets-2005552169527
+URL:https://www.eventbrite.com/e/all-the-feels-the-rb-cookout-rb-slow-jams-
+ throwbacks-tickets-2005552169527
+END:VEVENT
+BEGIN:VEVENT
+UID:8d0ab650e22a87e2@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270507T220000
+DTEND;TZID=America/Chicago:20270508T020000
+SUMMARY:SILENT PARTY CHICAGO "From the Go to the A" (Chicago Rap\, Trap & S
+ outhern Hip-Hop)
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:From the Go to the A at Bar 22. Grab your crew and switch betwe
+ en three headphone channels for Chicago Rap\, Trap & Southern Hip-Hop.  So
+ urce: Eventbrite. Tickets/info: https://www.eventbrite.com/e/silent-party-
+ chicago-from-the-go-to-the-a-chicago-rap-trap-southern-hip-hop-tickets-200
+ 5583132137
+URL:https://www.eventbrite.com/e/silent-party-chicago-from-the-go-to-the-a-
+ chicago-rap-trap-southern-hip-hop-tickets-2005583132137
+END:VEVENT
+BEGIN:VEVENT
 UID:efd891bda31de527@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270508T180000
 DTEND;TZID=America/Chicago:20270508T220000
 SUMMARY:Snotty Nose Rez Kids with Chloe Star and Blxckpunks
@@ -1274,7 +1148,7 @@ URL:https://www.songkick.com/concerts/43516486-snotty-nose-rez-kids-at-cobr
 END:VEVENT
 BEGIN:VEVENT
 UID:8f54a27038c8aa41@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270514T200000
 DTEND;TZID=America/Chicago:20270514T230000
 SUMMARY:Fantasia: The Love of Soul Tour with Anthony Hamilton & October Lon
@@ -1287,8 +1161,23 @@ URL:https://www.unitedcenter.com/events/2027/05/14/fantasia-the-love-of-sou
  l-tour/
 END:VEVENT
 BEGIN:VEVENT
+UID:32aa7661d45d2f4f@chicago-hiphop-events
+DTSTAMP:20261130T150502Z
+DTSTART;TZID=America/Chicago:20270521T220000
+DTEND;TZID=America/Chicago:20270522T020000
+SUMMARY:SILENT PARTY CHICAGO "Pass Me a Plate" (R&B\, Hip-Hop & Line Dances
+ )
+LOCATION:BAR22\, 2244 South Michigan Avenue\, Chicago
+DESCRIPTION:Pass Me a Plate at Bar 22. Grab your crew and switch between th
+ ree headphone channels for R&B\, Hip-Hop & Line Dances.  Source: Eventbrit
+ e. Tickets/info: https://www.eventbrite.com/e/silent-party-chicago-pass-me
+ -a-plate-rb-hip-hop-line-dances-tickets-2005583136149
+URL:https://www.eventbrite.com/e/silent-party-chicago-pass-me-a-plate-rb-hi
+ p-hop-line-dances-tickets-2005583136149
+END:VEVENT
+BEGIN:VEVENT
 UID:deb335975b115696@chicago-hiphop-events
-DTSTAMP:20261123T150543Z
+DTSTAMP:20261130T150502Z
 DTSTART;TZID=America/Chicago:20270913T200000
 DTEND;TZID=America/Chicago:20270913T230000
 SUMMARY:Sampa The Great
