@@ -7,37 +7,27 @@ X-WR-CALNAME:Chicagoland Jazz Events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
 UID:chijazz-1@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261208T190000
-DTEND;TZID=America/Chicago:20261208T210000
-SUMMARY:WDCB Presents Jazz at the Brewery + Live Broadcast: Pat Mallinger Quartet
-LOCATION:Skeleton Key Brewery\, Woodridge\, IL
-DESCRIPTION:Tue Dec 8\, 7-9pm\; live broadcast 7-8pm. Source: WDCB.
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20261214T183000
+DTEND;TZID=America/Chicago:20261214T203000
+SUMMARY:Preservation Hall Jazz Band's Creole Xmas
+LOCATION:Garcia's Chicago\, 901 W Weed St\, Chicago
+DESCRIPTION:Mon Dec 14\, 6:30pm and 9pm shows. Source: WDCB.
 URL:https://wdcb.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-2@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261211T193000
-DTEND;TZID=America/Chicago:20261211T213000
-SUMMARY:Ben Lewis Trio: Magic in the Moment – Round 2
-LOCATION:Studio5\, 2000 Green Bay Rd\, Evanston\, IL
-DESCRIPTION:Fri Dec 11\, 7:30pm. Source: WDCB.
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20261215T190000
+DTEND;TZID=America/Chicago:20261215T210000
+SUMMARY:Monthly Concert: Holiday Jazz with pianist Joe Hurt
+LOCATION:First Presbyterian Church of La Grange\, La Grange\, IL
+DESCRIPTION:Tue Dec 15\, 7pm. Source: WDCB.
 URL:https://wdcb.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-3@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261212T193000
-DTEND;TZID=America/Chicago:20261212T213000
-SUMMARY:Tammy McCann's Jazz Christmas Concert
-LOCATION:Nichols Concert Hall (MIC)\, Evanston\, IL
-DESCRIPTION:Sat Dec 12\, 7:30pm. Source: WDCB.
-URL:https://wdcb.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:chijazz-4@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261216T180000
 DTEND;TZID=America/Chicago:20261216T200000
 SUMMARY:WDCB Holiday Jazz Listening Party with Bob Signorelli
@@ -46,18 +36,28 @@ DESCRIPTION:Wed Dec 16\, 6-8pm. Source: WDCB.
 URL:https://wdcb.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-5@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-4@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261219T150000
-DTEND;TZID=America/Chicago:20261219T170000
-SUMMARY:WDCB Jazz at The Plex: Ben Paterson
+DTEND;TZID=America/Chicago:20261219T173000
+SUMMARY:WDCB Jazz at The Plex: Holiday Jazz Show with the Ben Paterson Trio
 LOCATION:Comedy Plex\, Oak Park\, IL
-DESCRIPTION:Sat Dec 19. Source: WDCB.
+DESCRIPTION:Sat Dec 19\, 3-5:30pm. Source: WDCB.
+URL:https://wdcb.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:chijazz-5@perplexity
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20261220T150000
+DTEND;TZID=America/Chicago:20261220T170000
+SUMMARY:Pete Ellman Big Band: The Twelve Grooves of Christmas with special guest Angel Spiccia
+LOCATION:The Venue\, Aurora\, IL
+DESCRIPTION:Sun Dec 20\, 3pm. Source: WDCB.
 URL:https://wdcb.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-6@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261202T190000
 DTEND;TZID=America/Chicago:20261202T210000
 SUMMARY:Patricia Barber
@@ -67,7 +67,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-7@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261203T190000
 DTEND;TZID=America/Chicago:20261203T210000
 SUMMARY:Julia Danielle Quartet
@@ -77,7 +77,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-8@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261204T190000
 DTEND;TZID=America/Chicago:20261204T210000
 SUMMARY:Paul Marinaro Quintet
@@ -87,7 +87,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-9@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261205T190000
 DTEND;TZID=America/Chicago:20261205T210000
 SUMMARY:Bria Skonberg
@@ -97,7 +97,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-10@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261206T190000
 DTEND;TZID=America/Chicago:20261206T210000
 SUMMARY:Mad-Good
@@ -107,7 +107,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-11@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261208T190000
 DTEND;TZID=America/Chicago:20261208T210000
 SUMMARY:Chris White Trio + 3-person Choir
@@ -117,7 +117,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-12@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261209T190000
 DTEND;TZID=America/Chicago:20261209T210000
 SUMMARY:Carmen Stokes Quartet
@@ -127,7 +127,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-13@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261210T190000
 DTEND;TZID=America/Chicago:20261210T210000
 SUMMARY:Zachary Finnegan's Timeless Quintet
@@ -137,7 +137,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-14@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261211T190000
 DTEND;TZID=America/Chicago:20261211T210000
 SUMMARY:Better Together
@@ -147,7 +147,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-15@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261212T190000
 DTEND;TZID=America/Chicago:20261212T210000
 SUMMARY:Joe Alterman Trio
@@ -157,7 +157,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-16@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261213T190000
 DTEND;TZID=America/Chicago:20261213T210000
 SUMMARY:Thaddeus Tukes Quartet
@@ -167,7 +167,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-17@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261215T190000
 DTEND;TZID=America/Chicago:20261215T210000
 SUMMARY:Chris White Trio + 3-person Choir
@@ -177,7 +177,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-18@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261216T190000
 DTEND;TZID=America/Chicago:20261216T210000
 SUMMARY:Michael Lerich Quartet
@@ -187,7 +187,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-19@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261217T190000
 DTEND;TZID=America/Chicago:20261217T210000
 SUMMARY:Jeremy Kahn Trio with special guest Victor Garcia
@@ -197,7 +197,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-20@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261218T190000
 DTEND;TZID=America/Chicago:20261218T210000
 SUMMARY:Bryan Eng
@@ -207,7 +207,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-21@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261219T190000
 DTEND;TZID=America/Chicago:20261219T210000
 SUMMARY:Chris Madsen Quartet with Alyssa Allgood
@@ -217,7 +217,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-22@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261220T190000
 DTEND;TZID=America/Chicago:20261220T210000
 SUMMARY:Chris White Trio + 3-person Choir
@@ -227,7 +227,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-23@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261223T190000
 DTEND;TZID=America/Chicago:20261223T210000
 SUMMARY:Abigail Riccards Quartet
@@ -237,7 +237,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-24@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261226T190000
 DTEND;TZID=America/Chicago:20261226T210000
 SUMMARY:Bosman Twins Quintet
@@ -247,7 +247,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-25@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261227T190000
 DTEND;TZID=America/Chicago:20261227T210000
 SUMMARY:Bobbi Wilsyn & Company
@@ -257,7 +257,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-26@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261230T190000
 DTEND;TZID=America/Chicago:20261230T210000
 SUMMARY:Patricia Barber
@@ -267,7 +267,7 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-27@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261231T190000
 DTEND;TZID=America/Chicago:20261231T210000
 SUMMARY:Denise Thimes
@@ -277,127 +277,97 @@ URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-28@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261207T200000
-DTEND;TZID=America/Chicago:20261208T000000
-SUMMARY:Joel Paterson & Friends
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:$10 cover. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270101T190000
+DTEND;TZID=America/Chicago:20270101T210000
+SUMMARY:Abigail Riccards Quartet
+LOCATION:Winter's Jazz Club\, 465 N McClurg Ct\, Chicago
+DESCRIPTION:Chicago Legends: Saluting the Music of Sam Cooke\, Chaka Khan\, Donny Hathaway and more!. Tickets: wintersjazzclub.com. Source: Winter's Jazz Club.
+URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-29@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261208T200000
-DTEND;TZID=America/Chicago:20261209T000000
-SUMMARY:Chicago Cellar Boys
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:$10 cover. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270102T190000
+DTEND;TZID=America/Chicago:20270102T210000
+SUMMARY:Chicago Soul Jazz Collective with LaShera Ellis
+LOCATION:Winter's Jazz Club\, 465 N McClurg Ct\, Chicago
+DESCRIPTION:Tickets: wintersjazzclub.com. Source: Winter's Jazz Club.
+URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-30@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261209T200000
-DTEND;TZID=America/Chicago:20261210T000000
-SUMMARY:Alfonso Ponticelli
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:$10 cover. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270103T190000
+DTEND;TZID=America/Chicago:20270103T210000
+SUMMARY:Chris Madsen & Friends featuring Julia Danielle
+LOCATION:Winter's Jazz Club\, 465 N McClurg Ct\, Chicago
+DESCRIPTION:Tickets: wintersjazzclub.com. Source: Winter's Jazz Club.
+URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-31@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261210T170000
-DTEND;TZID=America/Chicago:20261210T193000
-SUMMARY:Andy Brown
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:5pm-7:30pm set. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270106T190000
+DTEND;TZID=America/Chicago:20270106T210000
+SUMMARY:John Moulder Quartet
+LOCATION:Winter's Jazz Club\, 465 N McClurg Ct\, Chicago
+DESCRIPTION:Straight Ahead: His arrangements of Jazz Standards. Tickets: wintersjazzclub.com. Source: Winter's Jazz Club.
+URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-32@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261210T200000
-DTEND;TZID=America/Chicago:20261211T000000
-SUMMARY:Alan Gresik's Swing Orchestra
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:$10 cover. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270107T190000
+DTEND;TZID=America/Chicago:20270107T210000
+SUMMARY:Joshua Achiron Quartet
+LOCATION:Winter's Jazz Club\, 465 N McClurg Ct\, Chicago
+DESCRIPTION:Sinatra Rarities: Gems From the Vault of Ol' Blue Eyes. Tickets: wintersjazzclub.com. Source: Winter's Jazz Club.
+URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-33@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261211T171500
-DTEND;TZID=America/Chicago:20261211T190000
-SUMMARY:Chris Foreman
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:5:15pm-7pm set. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270108T190000
+DTEND;TZID=America/Chicago:20270108T210000
+SUMMARY:Better Together
+LOCATION:Winter's Jazz Club\, 465 N McClurg Ct\, Chicago
+DESCRIPTION:Music to Move Your Soul!. Tickets: wintersjazzclub.com. Source: Winter's Jazz Club.
+URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-34@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261211T200000
-DTEND;TZID=America/Chicago:20261212T000000
-SUMMARY:Fareed Haque/Tony Monaco Trio featuring Tommy Campbell
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:$20 cover. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270109T190000
+DTEND;TZID=America/Chicago:20270109T210000
+SUMMARY:Abigail Riccards Quartet
+LOCATION:Winter's Jazz Club\, 465 N McClurg Ct\, Chicago
+DESCRIPTION:Motown Gems: The Music of Stevie Wonder\, Smokey Robinson\, and Aretha Franklin. Tickets: wintersjazzclub.com. Source: Winter's Jazz Club.
+URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-35@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261212T010000
-DTEND;TZID=America/Chicago:20261212T033000
-SUMMARY:Green Mill Jam Session with Marquis Hill
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:Late set\, 1am-3:30am. $5 cover. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270110T190000
+DTEND;TZID=America/Chicago:20270110T210000
+SUMMARY:Clif Wallace Big Band
+LOCATION:Winter's Jazz Club\, 465 N McClurg Ct\, Chicago
+DESCRIPTION:Tickets: wintersjazzclub.com. Source: Winter's Jazz Club.
+URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-36@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261212T150000
-DTEND;TZID=America/Chicago:20261212T170000
-SUMMARY:Paper Machete
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:FREE. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270113T190000
+DTEND;TZID=America/Chicago:20270113T210000
+SUMMARY:Andy Brown Trio
+LOCATION:Winter's Jazz Club\, 465 N McClurg Ct\, Chicago
+DESCRIPTION:The Sound of Brazil: Bossa Nova & Samba by Jobim\, João Gilberto & Luiz Bonfá. Tickets: wintersjazzclub.com. Source: Winter's Jazz Club.
+URL:https://www.wintersjazzclub.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-37@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261212T200000
-DTEND;TZID=America/Chicago:20261213T000000
-SUMMARY:Fareed Haque/Tony Monaco Trio featuring Tommy Campbell
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:$20 cover. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:chijazz-38@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261213T010000
-DTEND;TZID=America/Chicago:20261213T040000
-SUMMARY:Righteous Rooster Organ Trio
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:Late set\, 1am-4am. $5 cover. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:chijazz-39@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261213T200000
-DTEND;TZID=America/Chicago:20261214T000000
-SUMMARY:Soul Message
-LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:$10 cover. Source: Green Mill.
-URL:https://greenmilljazz.com/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:chijazz-40@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261214T200000
 DTEND;TZID=America/Chicago:20261215T000000
 SUMMARY:Joel Paterson & Friends
@@ -406,8 +376,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-41@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-38@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261215T200000
 DTEND;TZID=America/Chicago:20261216T000000
 SUMMARY:Chicago Cellar Boys
@@ -416,8 +386,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-42@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-39@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261216T200000
 DTEND;TZID=America/Chicago:20261217T000000
 SUMMARY:Guitar Madness benefit for Toys for Tots
@@ -426,8 +396,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-43@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-40@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261217T170000
 DTEND;TZID=America/Chicago:20261217T193000
 SUMMARY:Andy Brown
@@ -436,8 +406,8 @@ DESCRIPTION:5pm-7:30pm set. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-44@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-41@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261217T200000
 DTEND;TZID=America/Chicago:20261218T000000
 SUMMARY:Alan Gresik's Swing Orchestra
@@ -446,8 +416,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-45@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-42@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261218T171500
 DTEND;TZID=America/Chicago:20261218T190000
 SUMMARY:Chris Foreman
@@ -456,8 +426,8 @@ DESCRIPTION:5:15pm-7pm set. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-46@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-43@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261218T200000
 DTEND;TZID=America/Chicago:20261219T000000
 SUMMARY:Matt Wilson's Christmas Tree-O
@@ -466,8 +436,8 @@ DESCRIPTION:$20 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-47@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-44@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261219T010000
 DTEND;TZID=America/Chicago:20261219T033000
 SUMMARY:Green Mill Jam Session with Marquis Hill
@@ -476,8 +446,8 @@ DESCRIPTION:Late set\, 1am-3:30am. $5 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-48@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-45@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261219T150000
 DTEND;TZID=America/Chicago:20261219T170000
 SUMMARY:Paper Machete
@@ -486,8 +456,8 @@ DESCRIPTION:FREE. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-49@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-46@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261219T200000
 DTEND;TZID=America/Chicago:20261220T000000
 SUMMARY:Matt Wilson's Christmas Tree-O
@@ -496,8 +466,8 @@ DESCRIPTION:$20 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-50@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-47@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261220T010000
 DTEND;TZID=America/Chicago:20261220T040000
 SUMMARY:Righteous Rooster Organ Trio
@@ -506,8 +476,8 @@ DESCRIPTION:Late set\, 1am-4am. $5 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-51@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-48@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261220T150000
 DTEND;TZID=America/Chicago:20261220T170000
 SUMMARY:Uptown Poetry Slam Christmas Show
@@ -516,8 +486,8 @@ DESCRIPTION:$10 cover. Jazz-backed poetry slam.. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-52@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-49@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261220T200000
 DTEND;TZID=America/Chicago:20261221T000000
 SUMMARY:Soul Message
@@ -526,8 +496,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-53@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-50@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261222T200000
 DTEND;TZID=America/Chicago:20261223T000000
 SUMMARY:Chicago Cellar Boys
@@ -536,8 +506,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-54@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-51@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261223T200000
 DTEND;TZID=America/Chicago:20261224T000000
 SUMMARY:Alfonso Ponticelli
@@ -546,8 +516,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-55@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-52@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261224T170000
 DTEND;TZID=America/Chicago:20261224T193000
 SUMMARY:Andy Brown
@@ -556,8 +526,8 @@ DESCRIPTION:5pm-7:30pm set. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-56@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-53@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261225T171500
 DTEND;TZID=America/Chicago:20261225T190000
 SUMMARY:Chris Foreman
@@ -566,8 +536,8 @@ DESCRIPTION:5:15pm-7pm set. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-57@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-54@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261226T010000
 DTEND;TZID=America/Chicago:20261226T033000
 SUMMARY:Green Mill Jam Session with Marquis Hill
@@ -576,8 +546,8 @@ DESCRIPTION:Late set\, 1am-3:30am. $5 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-58@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-55@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261226T150000
 DTEND;TZID=America/Chicago:20261226T170000
 SUMMARY:Paper Machete
@@ -586,8 +556,8 @@ DESCRIPTION:FREE. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-59@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-56@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261227T010000
 DTEND;TZID=America/Chicago:20261227T040000
 SUMMARY:Righteous Rooster Organ Trio
@@ -596,8 +566,8 @@ DESCRIPTION:Late set\, 1am-4am. $5 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-60@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-57@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261227T160000
 DTEND;TZID=America/Chicago:20261227T180000
 SUMMARY:Chicago Jazz Composers Collective
@@ -606,8 +576,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-61@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-58@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261227T200000
 DTEND;TZID=America/Chicago:20261228T000000
 SUMMARY:Soul Message
@@ -616,8 +586,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-62@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-59@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261228T200000
 DTEND;TZID=America/Chicago:20261229T000000
 SUMMARY:Joel Paterson & Friends
@@ -626,8 +596,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-63@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-60@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261229T200000
 DTEND;TZID=America/Chicago:20261230T000000
 SUMMARY:Chicago Cellar Boys
@@ -636,8 +606,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-64@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-61@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261230T200000
 DTEND;TZID=America/Chicago:20261231T000000
 SUMMARY:Alfonso Ponticelli
@@ -646,8 +616,8 @@ DESCRIPTION:$10 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-65@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-62@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261231T170000
 DTEND;TZID=America/Chicago:20261231T193000
 SUMMARY:Andy Brown
@@ -656,28 +626,48 @@ DESCRIPTION:5pm-7:30pm set. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-66@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-63@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261231T200000
-DTEND;TZID=America/Chicago:20270101T000000
-SUMMARY:Alan Gresik's Swing Orchestra
+DTEND;TZID=America/Chicago:20270101T003000
+SUMMARY:New Year's Eve Bash: Battle of the Saxes
 LOCATION:Green Mill\, 4802 N Broadway\, Chicago
-DESCRIPTION:$10 cover. Source: Green Mill.
+DESCRIPTION:Dec 31\, 8pm-12:30am.. Source: Green Mill.
+URL:https://greenmilljazz.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:chijazz-64@perplexity
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270102T010000
+DTEND;TZID=America/Chicago:20270102T033000
+SUMMARY:Green Mill Jam Session with Marquis Hill
+LOCATION:Green Mill\, 4802 N Broadway\, Chicago
+DESCRIPTION:Late set\, 1am-3:30am. $5 cover. Source: Green Mill.
+URL:https://greenmilljazz.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:chijazz-65@perplexity
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270102T150000
+DTEND;TZID=America/Chicago:20270102T170000
+SUMMARY:Paper Machete
+LOCATION:Green Mill\, 4802 N Broadway\, Chicago
+DESCRIPTION:FREE. Source: Green Mill.
+URL:https://greenmilljazz.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:chijazz-66@perplexity
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270103T010000
+DTEND;TZID=America/Chicago:20270103T040000
+SUMMARY:Righteous Rooster Organ Trio
+LOCATION:Green Mill\, 4802 N Broadway\, Chicago
+DESCRIPTION:Late set\, 1am-4am. $5 cover. Source: Green Mill.
 URL:https://greenmilljazz.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-67@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261207T190000
-DTEND;TZID=America/Chicago:20261207T220000
-SUMMARY:The Monday Jam hosted by Danny G Felix
-LOCATION:Le Piano\, 6970 N Glenwood Ave\, Chicago
-DESCRIPTION:$10 cover. Source: ChicagoJazz.com.
-URL:https://www.chicagojazz.com/jazz-calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:chijazz-68@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261214T190000
 DTEND;TZID=America/Chicago:20261214T220000
 SUMMARY:The Monday Jam hosted by Danny G Felix
@@ -686,10 +676,20 @@ DESCRIPTION:$10 cover. Source: ChicagoJazz.com.
 URL:https://www.chicagojazz.com/jazz-calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:chijazz-68@perplexity
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20261221T190000
+DTEND;TZID=America/Chicago:20261221T220000
+SUMMARY:The Monday Jam hosted by Danny G Felix
+LOCATION:Le Piano\, 6970 N Glenwood Ave\, Chicago
+DESCRIPTION:$10 cover. Source: ChicagoJazz.com.
+URL:https://www.chicagojazz.com/jazz-calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:chijazz-69@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261210T180000
-DTEND;TZID=America/Chicago:20261210T210000
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20261217T180000
+DTEND;TZID=America/Chicago:20261217T210000
 SUMMARY:WDCB Jazz Night — Labriola Ristorante
 LOCATION:Labriola Ristorante\, 3011 Butterfield Rd\, Oak Brook\, IL
 DESCRIPTION:WDCB Jazz Thursdays. Source: ChicagoJazz.com.
@@ -697,9 +697,9 @@ URL:https://www.chicagojazz.com/jazz-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-70@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261210T180000
-DTEND;TZID=America/Chicago:20261210T210000
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20261217T180000
+DTEND;TZID=America/Chicago:20261217T210000
 SUMMARY:WDCB Jazz Thursdays — Adelle's
 LOCATION:Adelle's Modern Kitchen + Bar\, 535 W Liberty Dr\, Wheaton\, IL
 DESCRIPTION:WDCB Jazz Thursdays. Source: ChicagoJazz.com.
@@ -707,9 +707,9 @@ URL:https://www.chicagojazz.com/jazz-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-71@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261217T180000
-DTEND;TZID=America/Chicago:20261217T210000
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20261224T180000
+DTEND;TZID=America/Chicago:20261224T210000
 SUMMARY:WDCB Jazz Night — Labriola Ristorante
 LOCATION:Labriola Ristorante\, 3011 Butterfield Rd\, Oak Brook\, IL
 DESCRIPTION:WDCB Jazz Thursdays. Source: ChicagoJazz.com.
@@ -717,9 +717,9 @@ URL:https://www.chicagojazz.com/jazz-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-72@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261217T180000
-DTEND;TZID=America/Chicago:20261217T210000
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20261224T180000
+DTEND;TZID=America/Chicago:20261224T210000
 SUMMARY:WDCB Jazz Thursdays — Adelle's
 LOCATION:Adelle's Modern Kitchen + Bar\, 535 W Liberty Dr\, Wheaton\, IL
 DESCRIPTION:WDCB Jazz Thursdays. Source: ChicagoJazz.com.
@@ -727,7 +727,7 @@ URL:https://www.chicagojazz.com/jazz-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-73@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261220T200000
 DTEND;TZID=America/Chicago:20261220T220000
 SUMMARY:Freedom From and Freedom To
@@ -737,7 +737,7 @@ URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-74@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261212T170000
 DTEND;TZID=America/Chicago:20261212T183000
 SUMMARY:Golden Hour Featuring Lizzi Trumbore
@@ -747,37 +747,7 @@ URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:chijazz-75@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261208T190000
-DTEND;TZID=America/Chicago:20261208T210000
-SUMMARY:Holiday Rhythms 2026 @ The Jazz Showcase
-LOCATION:Jazz Showcase\, 806 S Plymouth Ct\, Chicago
-DESCRIPTION:From $55.20. Source: Eventbrite Chicago jazz events. Source: Eventbrite.
-URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:chijazz-76@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261209T190000
-DTEND;TZID=America/Chicago:20261209T210000
-SUMMARY:Holiday Rhythms 2026 @ The Jazz Showcase
-LOCATION:Jazz Showcase\, 806 S Plymouth Ct\, Chicago
-DESCRIPTION:From $55.20. Source: Eventbrite Chicago jazz events. Source: Eventbrite.
-URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:chijazz-77@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261213T143000
-DTEND;TZID=America/Chicago:20261213T163000
-SUMMARY:Jo Ann Daugherty Jazz Trio | Printmaker Deborah Maris Lader
-LOCATION:Artifact Events\, 4325 N Ravenswood Ave\, Chicago
-DESCRIPTION:From $33.85. Source: Eventbrite Chicago jazz events. Source: Eventbrite.
-URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:chijazz-78@perplexity
-DTSTAMP:20261207T141443Z
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20270117T143000
 DTEND;TZID=America/Chicago:20270117T163000
 SUMMARY:Apasionado Duo | Artist Anne Leuck (tango\, jazz & global sounds)
@@ -786,18 +756,8 @@ DESCRIPTION:From $33.85. Source: Eventbrite Chicago jazz events. Source: Eventbr
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-79@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261211T190000
-DTEND;TZID=America/Chicago:20261211T210000
-SUMMARY:Ricano Vol. II by Jonathan Suazo
-LOCATION:Segundo Ruiz Belvis Cultural Center\, Chicago
-DESCRIPTION:Free (2-for-1 deal). Source: Eventbrite Chicago jazz events. Source: Eventbrite.
-URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:chijazz-80@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-76@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261217T170000
 DTEND;TZID=America/Chicago:20261217T183000
 SUMMARY:Golden Hour Featuring An Evening of Jazz with Brian Citro
@@ -806,18 +766,8 @@ DESCRIPTION:Free. Source: Eventbrite Chicago jazz events. Source: Eventbrite.
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-81@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261208T190000
-DTEND;TZID=America/Chicago:20261208T210000
-SUMMARY:Touch of Funk — a jazz cabaret at Dorothy
-LOCATION:Dorothy\, Chicago
-DESCRIPTION:From $17.88. Source: Eventbrite Chicago jazz events. Source: Eventbrite.
-URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:chijazz-82@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-77@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261219T183000
 DTEND;TZID=America/Chicago:20261219T220000
 SUMMARY:An Evening of Luxury Soul & Jazz
@@ -826,8 +776,8 @@ DESCRIPTION:Free. Source: Eventbrite Chicago jazz events. Source: Eventbrite.
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-83@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-78@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261216T183000
 DTEND;TZID=America/Chicago:20261216T203000
 SUMMARY:Duke Ellington's Nutcracker Suite Performed Live @ JRAC
@@ -836,8 +786,8 @@ DESCRIPTION:Check ticket price. Source: Eventbrite Chicago jazz events. Source: 
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-84@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-79@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261210T190000
 DTEND;TZID=America/Chicago:20261210T210000
 SUMMARY:Vince Guaraldi's A Charlie Brown Christmas Performed Live @ JRAC
@@ -846,8 +796,8 @@ DESCRIPTION:Check ticket price. Source: Eventbrite Chicago jazz events. Source: 
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-85@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-80@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261218T193000
 DTEND;TZID=America/Chicago:20261218T220000
 SUMMARY:Elastic Arts Holiday Party (FREE) Damon Locks\, Clausen / Jesalva Duo\, KVL
@@ -856,8 +806,8 @@ DESCRIPTION:Free. Source: Eventbrite Chicago jazz events. Source: Eventbrite.
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-86@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-81@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261226T203000
 DTEND;TZID=America/Chicago:20261226T223000
 SUMMARY:DKV Trio at Elastic Arts (Two Nights)
@@ -866,8 +816,8 @@ DESCRIPTION:From $28.52. Source: Eventbrite Chicago jazz events. Source: Eventbr
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-87@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-82@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261216T210000
 DTEND;TZID=America/Chicago:20261216T230000
 SUMMARY:Duke Ellington's Nutcracker Suite Performed Live @ JRAC (2nd Show)
@@ -876,8 +826,8 @@ DESCRIPTION:Check ticket price. Source: Eventbrite Chicago jazz events. Source: 
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-88@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-83@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261222T190000
 DTEND;TZID=America/Chicago:20261222T210000
 SUMMARY:Live Music w/Minority Exchange
@@ -886,18 +836,18 @@ DESCRIPTION:Check ticket price. Source: Eventbrite Chicago jazz events. Source: 
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-89@perplexity
-DTSTAMP:20261207T141443Z
-DTSTART;TZID=America/Chicago:20261209T193000
-DTEND;TZID=America/Chicago:20261209T213000
-SUMMARY:Equine Revival Ensemble Live at Fulton Street Collective
-LOCATION:Fulton Street Collective\, 1820 W Fulton St\, Chicago
-DESCRIPTION:Check ticket price. Source: Eventbrite Chicago jazz events. Source: Eventbrite.
+UID:chijazz-84@perplexity
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270102T190000
+DTEND;TZID=America/Chicago:20270102T210000
+SUMMARY:IAN MAKSIN in CHICAGO: Winter Solstice
+LOCATION:Art of Gallery\, Chicago
+DESCRIPTION:From $33.85. Source: Eventbrite Chicago jazz events. Source: Eventbrite.
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-90@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-85@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261214T180000
 DTEND;TZID=America/Chicago:20261214T210000
 SUMMARY:The Brown Derby Jazz Series: All Star Lineup and Series Closeout Celebration
@@ -906,13 +856,23 @@ DESCRIPTION:From $23.18. Source: Eventbrite Chicago jazz events. Source: Eventbr
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:chijazz-91@perplexity
-DTSTAMP:20261207T141443Z
+UID:chijazz-86@perplexity
+DTSTAMP:20261214T140703Z
 DTSTART;TZID=America/Chicago:20261216T193000
 DTEND;TZID=America/Chicago:20261216T213000
 SUMMARY:RJ & The Assignment: The Chicago Homecoming LIVE featuring Jocelyn Winston
 LOCATION:Pitch & Pour Supper Club\, Chicago
 DESCRIPTION:From $44.52. Source: Eventbrite Chicago jazz events. Source: Eventbrite.
 URL:https://www.eventbrite.com/d/il--chicago/jazz-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:chijazz-87@perplexity
+DTSTAMP:20261214T140703Z
+DTSTART;TZID=America/Chicago:20270110T140000
+DTEND;TZID=America/Chicago:20270110T160000
+SUMMARY:Jazz Got Me Here — monthly improv jazz pop-up
+LOCATION:Drip Collective\, 172 N Racine Ave\, Chicago
+DESCRIPTION:Sun Jan 10\, 2-4pm. Free. Improvised jazz ensemble led by saxophonist Kenneth Leftridge Jr.\; monthly residency\, second Sundays. Arrive early. Source: Block Club Chicago.
+URL:https://blockclubchicago.org/2026/12/11/jazz-got-me-here-brings-tiny-desk-vibes-to-drip-collective/
 END:VEVENT
 END:VCALENDAR
